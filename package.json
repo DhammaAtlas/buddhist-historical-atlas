@@ -1,0 +1,15 @@
+{
+  "name": "@dhamma-atlas/historical-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Evidence-tiered historical and geographic atlas mapping classical Buddhist sites, textual provenance, and archaeological status.",
+  "scripts": {
+    "build": "node scripts/build-manifest.mjs",
+    "verify": "node scripts/build-manifest.mjs --check",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

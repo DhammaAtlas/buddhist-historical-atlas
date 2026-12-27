@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "package_version": "0.1.0",
+  "counts": {
+    "total_places": 12,
+    "by_region": {
+      "majjhimadesa": 9,
+      "sri_lanka": 3
+    },
+    "by_canonical_status": {
+      "attested_in_canon": 9,
+      "not_in_early_canon": 3
+    },
+    "by_archaeological_status": {
+      "archaeologically_attested": 10,
+      "debated": 1,
+      "traditional_identification": 1
+    }
+  },
+  "artifacts": {
+    "data/places.json": {
+      "bytes": 35066,
+      "sha256": "e44aca6916513e179d34d6e602d1eb2b9e7b4f77e900d5588c9cb9c139ab5926"
+    },
+    "schema/gazetteer.schema.json": {
+      "bytes": 4768,
+      "sha256": "8be2ea3ead737b93bc804ca00043ed7684c2aeb5708ab96f9b3a96e04c27aaa0"
+    }
+  }
+}

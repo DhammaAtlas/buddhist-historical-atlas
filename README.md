@@ -1,23 +1,35 @@
-# Buddhist Historical Atlas
+# Buddhist Historical Atlas (`@dhamma-atlas/historical-atlas`)
 
-> **Status:** Planned / Incubation (Private)
+> **Status:** Active v0.1 Pilot (Private) · 12 evidence-tiered South Asian Buddhist sites
 
-A planned evidence-first historical and geographic atlas mapping classical Buddhist places, textual transmission lineages, councils, and canonical place-name attestations.
+An evidence-first historical and geographic atlas mapping classical Buddhist places across **Majjhimadesa** and **Ancient Sri Lanka**, keeping early canonical attestations, commentarial/chronicle traditions, and archaeological status visibly separated.
 
-## Planned scope
+## Pilot Gazetteer Coverage (v0.1)
 
-- **Canonical & commentarial geography:** sites across Majjhimadesa, ancient Sri Lanka, and early transmission routes linked to primary textual citations.
-- **Layered evidence model:** visibly separate canonical Pāli attestations, commentarial traditions, chronicles (Vaṃsa literature), and modern archaeological or epigraphic sources.
-- **Cross-atlas interoperability:** link canonical place and person identifiers back to [	ipitaka-knowledge-graph](https://github.com/DhammaAtlas/tipitaka-knowledge-graph), [jataka-knowledge-graph](https://github.com/DhammaAtlas/jataka-knowledge-graph), and [dhamma-ontology](https://github.com/DhammaAtlas/dhamma-ontology).
+| Region | Sites | Examples & Honest Boundaries |
+| --- | ---: | --- |
+| **Majjhimadesa** | 9 | Uruvelā (Bodh Gayā, linked to `ud1.1#s02`), Isipatana, Bārāṇasī (linked to `ja5`/`ja7`), Sāvatthī (`ja13`), Rājagaha, Lumbinī, Kapilavatthu *(archaeologically marked `debated`: Tilaurakot vs. Piprahwa)*, Vesālī, Kusinārā |
+| **Ancient Sri Lanka** | 3 | Anurādhapura, Mihintale, Aluvihāra *(explicitly marked `not_in_early_canon`; Aluvihāra marked `traditional_identification`)* |
 
-## Design standards
+## Three-Layer Evidence Standard
 
-- **Citation-first:** every mapped location, route, or historical period carries explicit source provenance and uncertainty markers.
-- **Multilingual & accessible:** Sinhala, Pāli, and English place names with keyboard-accessible tabular/2D fallbacks alongside interactive maps.
-- **Quote-free open assets:** reproducible, SHA-256-verified GeoJSON/JSON manifests respecting all upstream source licences.
+Every record in [`data/places.json`](data/places.json) validates against [`schema/gazetteer.schema.json`](schema/gazetteer.schema.json) and separates:
+1. **`canonical_attestation`** — `attested_in_canon` vs. `not_in_early_canon`, with verified links to Tipiṭaka Cosmos and Jātaka Cosmos where indexed.
+2. **`traditional_chronicle`** — commentarial and Vaṃsa sources (Aṭṭhakathā, Dīpavaṃsa, Mahāvaṃsa).
+3. **`archaeological_horizon`** — `archaeologically_attested`, `traditional_identification`, or `debated`, paired with explicit coordinate precision notes (`site_approximate` / `district_approximate`).
 
-## Activation checklist
+## Preview & Verify Locally (Zero Dependencies, Node 22+)
 
-- [ ] Establish pinned gazetteer schema with canonical/commentarial/archaeological evidence tiers.
-- [ ] Seed pilot place-name index linked to verified Tipiṭaka & Jātaka receipts.
-- [ ] Build static interactive map + accessible fallback viewer.
+```sh
+npm run build   # Regenerate data/manifest.json SHA-256 digests
+npm run verify  # Fail-closed SHA-256 manifest check
+npm test        # Validate schema, evidence separation, and honest uncertainty gates
+node --check web/atlas.js
+```
+
+To open the interactive bilingual SVG map & gazetteer locally, serve the repository root and visit `/web/`:
+
+```sh
+python -m http.server 4173
+# Open http://127.0.0.1:4173/web/
+```

@@ -1,0 +1,108 @@
+:root {
+  color-scheme: dark;
+  --deep: #0a0f1e;
+  --ground: #10172a;
+  --panel: #141b2f;
+  --ink: #f6efe2;
+  --muted: #c6beb1;
+  --gold: #e8c87a;
+  --line: #5b4d36;
+  --filigree: #b28b49;
+  --accent-bg: #e8c87a;
+  --accent-ink: #1e160d;
+  --attested: #65c29c;
+  --trad: #e8c87a;
+  --debated: #e58367;
+  --land: #1a243d;
+  --water: #0b1224;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: "Noto Sans Sinhala", "Nirmala UI", system-ui, sans-serif;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --deep: #f4ead6;
+  --ground: #ebdec5;
+  --panel: #fffaf0;
+  --ink: #261d17;
+  --muted: #5c4b3c;
+  --gold: #7c4d18;
+  --line: #c7ae83;
+  --filigree: #9e773e;
+  --accent-bg: #5a3714;
+  --accent-ink: #fff6e5;
+  --attested: #1d7a56;
+  --trad: #8f5c16;
+  --debated: #b34227;
+  --land: #e6d6b8;
+  --water: #efe4cf;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--deep); color: var(--ink); font-family: var(--font-sans); line-height: 1.6; }
+a { color: var(--gold); }
+:focus-visible { outline: 3px solid #d58e39; outline-offset: 3px; }
+
+.skip-link { position: absolute; left: 1rem; top: -100px; background: var(--panel); color: var(--ink); padding: 0.5rem 0.9rem; border: 1px solid var(--filigree); z-index: 50; }
+.skip-link:focus { top: 1rem; }
+
+.masthead { border-bottom: 1px solid var(--line); background: var(--ground); }
+.masthead-inner { max-width: 82rem; margin: 0 auto; padding: 0.85rem clamp(1rem, 3vw, 2rem); display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 0.7rem; }
+.brand-seal { width: 2.2rem; height: 2.2rem; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--filigree); color: var(--gold); font-size: 1.2rem; }
+.brand strong { display: block; font-family: var(--font-serif); font-size: 1.15rem; }
+.brand small { display: block; font-size: 0.75rem; color: var(--muted); }
+
+.controls { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+.segmented { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--panel); }
+button { font: inherit; font-size: 0.84rem; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 0.42rem 0.75rem; cursor: pointer; }
+.segmented button { border: 0; border-radius: 0; }
+button[aria-pressed="true"] { background: var(--accent-bg); color: var(--accent-ink); border-color: var(--accent-bg); font-weight: 700; }
+.portal-link { font-size: 0.85rem; text-decoration: none; padding: 0.42rem 0.7rem; border: 1px solid var(--line); border-radius: 6px; }
+
+.layout { max-width: 82rem; margin: 0 auto; padding: 1.25rem clamp(1rem, 3vw, 2rem) 3rem; }
+.toolbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.15rem; }
+.filter-group { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.6rem 1.1rem; font-size: 0.8rem; color: var(--muted); }
+.dot { display: inline-block; width: 0.65rem; height: 0.65rem; border-radius: 50%; margin-right: 0.35rem; vertical-align: middle; }
+.dot-attested { background: var(--attested); }
+.dot-trad { background: var(--trad); }
+.dot-debated { background: var(--debated); }
+
+.atlas-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+.map-panel, .detail-card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 1rem; }
+#atlas-svg { width: 100%; height: auto; display: block; background: var(--water); border: 1px solid var(--line); border-radius: 6px; }
+.map-footnote { margin: 0.7rem 0 0; font-size: 0.8rem; color: var(--muted); }
+
+.detail-card h1 { font-family: var(--font-serif); font-size: 1.55rem; margin: 0.25rem 0; }
+.pali-line { color: var(--gold); font-size: 0.92rem; margin: 0 0 0.65rem; }
+.meta-row { font-size: 0.83rem; color: var(--muted); margin: 0 0 1rem; }
+.tier-block { border-top: 1px solid var(--line); padding-top: 0.8rem; margin-top: 0.8rem; }
+.tier-head { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.35rem; }
+.tier-head h2 { font-family: var(--font-serif); font-size: 1rem; margin: 0; }
+.badge { font-size: 0.72rem; font-weight: 700; padding: 0.16rem 0.48rem; border-radius: 4px; border: 1px solid var(--line); }
+.badge-attested { color: var(--attested); border-color: var(--attested); }
+.badge-trad { color: var(--trad); border-color: var(--trad); }
+.badge-debated { color: var(--debated); border-color: var(--debated); }
+.tier-block p { margin: 0.35rem 0; font-size: 0.9rem; color: var(--muted); }
+.ref-list { list-style: none; padding: 0; margin: 0.45rem 0 0; display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.ref-list a { font-size: 0.82rem; padding: 0.25rem 0.55rem; border: 1px solid var(--line); border-radius: 5px; text-decoration: none; }
+
+.gazetteer-section { margin-top: 2rem; }
+.gazetteer-section h2 { font-family: var(--font-serif); font-size: 1.35rem; margin: 0 0 0.85rem; }
+.gazetteer-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 0.8rem; }
+.gaz-btn { text-align: left; padding: 0.85rem; display: flex; flex-direction: column; gap: 0.25rem; }
+.gaz-btn strong { font-family: var(--font-serif); font-size: 1rem; }
+.gaz-btn small { color: var(--muted); font-size: 0.78rem; }
+.gaz-btn[aria-current="true"] { border-color: var(--gold); box-shadow: inset 0 0 0 1px var(--gold); }
+
+.site-footer { border-top: 1px solid var(--line); background: var(--ground); padding: 1.25rem clamp(1rem, 3vw, 2rem); text-align: center; font-size: 0.85rem; color: var(--muted); }
+.site-footer p { margin: 0; }
+
+.map-node { cursor: pointer; }
+.map-node text { fill: var(--ink); font-size: 11px; font-weight: 600; pointer-events: none; }
+.map-node[aria-pressed="true"] circle { stroke: #fff; stroke-width: 2.5; }
+
+@media (max-width: 900px) {
+  .atlas-grid { grid-template-columns: 1fr; }
+}

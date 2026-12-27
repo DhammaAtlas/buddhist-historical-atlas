@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buddhist Historical Atlas · DhammaAtlas Pilot</title>
+  <meta name="description" content="Evidence-tiered historical and geographic atlas separating canonical attestations, chronicle traditions, and archaeological status across South Asian Buddhist sites.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#atlas-main" data-i18n="skip">Skip to atlas</a>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <span class="brand-seal" aria-hidden="true">☸</span>
+        <div>
+          <strong data-i18n="title">Buddhist Historical Atlas</strong>
+          <small data-i18n="subtitle">DhammaAtlas Pilot · Evidence-Tiered Gazetteer</small>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="segmented" role="group" aria-label="Language">
+          <button type="button" id="lang-en" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" id="lang-si" data-lang="si" aria-pressed="false">සිං</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false">
+          <span aria-hidden="true" id="theme-icon">☀</span>
+          <span data-i18n="themeDay">Parchment</span>
+        </button>
+        <a class="portal-link" href="https://dhamma-atlas-nibbana.web.app/" target="_blank" rel="noopener noreferrer" data-i18n="portalLink">DhammaAtlas ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="atlas-main" class="layout">
+    <section class="toolbar" aria-label="Region and evidence filters">
+      <div class="filter-group" role="group" aria-label="Region view">
+        <button type="button" data-region="all" aria-pressed="true" data-i18n="regAll">All South Asia (12)</button>
+        <button type="button" data-region="majjhimadesa" aria-pressed="false" data-i18n="regMajjhima">Majjhimadesa (9)</button>
+        <button type="button" data-region="sri_lanka" aria-pressed="false" data-i18n="regLanka">Ancient Sri Lanka (3)</button>
+      </div>
+      <div class="legend" aria-label="Archaeological status key">
+        <span><i class="dot dot-attested"></i><span data-i18n="legAttested">Archaeologically attested</span></span>
+        <span><i class="dot dot-trad"></i><span data-i18n="legTrad">Traditional identification</span></span>
+        <span><i class="dot dot-debated"></i><span data-i18n="legDebated">Debated localization</span></span>
+      </div>
+    </section>
+
+    <div class="atlas-grid">
+      <section class="map-panel" aria-label="Interactive geographic map">
+        <svg id="atlas-svg" viewBox="0 0 600 620" role="img" aria-label="Map of pilot classical Buddhist sites in South Asia"></svg>
+        <p class="map-footnote" data-i18n="mapFootnote">
+          Coordinates mark approximate modern reference sites, not ancient political boundaries. Select any marker or site in the list to compare evidence layers.
+        </p>
+      </section>
+
+      <aside class="inspector-panel" aria-live="polite">
+        <div id="site-detail" class="detail-card"></div>
+      </aside>
+    </div>
+
+    <section class="gazetteer-section" aria-labelledby="gaz-heading">
+      <h2 id="gaz-heading" data-i18n="gazHeading">Accessible Pilot Gazetteer</h2>
+      <div id="gazetteer-list" class="gazetteer-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer">
+      Early canonical attestations, commentarial/chronicle traditions, and archaeological status are kept strictly separated.
+    </p>
+  </footer>
+
+  <script src="./atlas.js" defer></script>
+</body>
+</html>

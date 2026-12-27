@@ -1,0 +1,32 @@
+name: Verify Buddhist Historical Atlas
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Check viewer script syntax
+        run: node --check web/atlas.js
+
+      - name: Verify SHA-256 manifest
+        run: npm run verify
+
+      - name: Run gazetteer and evidence-separation tests
+        run: npm test

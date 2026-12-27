@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/DhammaAtlas/buddhist-historical-atlas/schema/gazetteer.schema.json",
+  "title": "DhammaAtlas Historical Gazetteer",
+  "type": "object",
+  "required": ["schema_version", "scope_note", "places"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "scope_note": { "type": "string", "minLength": 20 },
+    "places": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "region",
+          "names",
+          "modern_locality",
+          "coordinates",
+          "canonical_attestation",
+          "traditional_chronicle",
+          "archaeological_horizon",
+          "linked_explorers"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "region": { "enum": ["majjhimadesa", "sri_lanka", "gandhara_northwest"] },
+          "names": {
+            "type": "object",
+            "required": ["pi", "pi_latn", "si", "en"],
+            "properties": {
+              "pi": { "type": "string", "minLength": 1 },
+              "pi_latn": { "type": "string", "minLength": 1 },
+              "si": { "type": "string", "minLength": 1 },
+              "en": { "type": "string", "minLength": 1 }
+            },
+            "additionalProperties": false
+          },
+          "modern_locality": {
+            "type": "object",
+            "required": ["en", "si"],
+            "properties": {
+              "en": { "type": "string", "minLength": 1 },
+              "si": { "type": "string", "minLength": 1 }
+            },
+            "additionalProperties": false
+          },
+          "coordinates": {
+            "type": "object",
+            "required": ["lat", "lon", "precision"],
+            "properties": {
+              "lat": { "type": "number", "minimum": 5, "maximum": 36 },
+              "lon": { "type": "number", "minimum": 68, "maximum": 92 },
+              "precision": { "enum": ["site_approximate", "district_approximate"] }
+            },
+            "additionalProperties": false
+          },
+          "canonical_attestation": {
+            "type": "object",
+            "required": ["status", "summary_en", "summary_si", "references"],
+            "properties": {
+              "status": { "enum": ["attested_in_canon", "not_in_early_canon"] },
+              "summary_en": { "type": "string", "minLength": 10 },
+              "summary_si": { "type": "string", "minLength": 10 },
+              "references": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["corpus", "ref", "label"],
+                  "properties": {
+                    "corpus": { "type": "string", "minLength": 1 },
+                    "ref": { "type": "string", "minLength": 1 },
+                    "label": { "type": "string", "minLength": 1 },
+                    "url": { "type": "string" }
+                  },
+                  "additionalProperties": false
+                }
+              }
+            },
+            "additionalProperties": false
+          },
+          "traditional_chronicle": {
+            "type": "object",
+            "required": ["summary_en", "summary_si", "sources"],
+            "properties": {
+              "summary_en": { "type": "string", "minLength": 10 },
+              "summary_si": { "type": "string", "minLength": 10 },
+              "sources": { "type": "array", "items": { "type": "string" } }
+            },
+            "additionalProperties": false
+          },
+          "archaeological_horizon": {
+            "type": "object",
+            "required": ["status", "summary_en", "summary_si"],
+            "properties": {
+              "status": {
+                "enum": [
+                  "archaeologically_attested",
+                  "traditional_identification",
+                  "debated"
+                ]
+              },
+              "summary_en": { "type": "string", "minLength": 10 },
+              "summary_si": { "type": "string", "minLength": 10 }
+            },
+            "additionalProperties": false
+          },
+          "linked_explorers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["label_en", "label_si", "url"],
+              "properties": {
+                "label_en": { "type": "string", "minLength": 1 },
+                "label_si": { "type": "string", "minLength": 1 },
+                "url": { "type": "string", "minLength": 1 }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
