@@ -1,37 +1,38 @@
 {
   "schema_version": 1,
-  "package_version": "0.2.0",
+  "package_version": "0.3.0",
   "counts": {
-    "total_places": 24,
+    "total_places": 30,
     "total_routes": 1,
-    "total_route_stops": 7,
+    "total_route_stops": 9,
     "by_region": {
       "majjhimadesa": 15,
       "gandhara_northwest": 1,
-      "sri_lanka": 8
+      "sri_lanka": 8,
+      "southeast_asia": 6
     },
     "by_canonical_status": {
       "attested_in_canon": 15,
-      "not_in_early_canon": 9
+      "not_in_early_canon": 15
     },
     "by_archaeological_status": {
-      "archaeologically_attested": 20,
+      "archaeologically_attested": 26,
       "traditional_identification": 2,
       "debated": 2
     }
   },
   "artifacts": {
     "data/places.json": {
-      "bytes": 72026,
-      "sha256": "792072538b7abf11fd6cc89671c44b726b614f60f79bf2479a594e6fa27286c9"
+      "bytes": 89793,
+      "sha256": "40b53dde61b2e783e9fcb1ec4cd8282890bbcb7c81afe6a0f20288535d553aa8"
     },
     "data/routes.json": {
-      "bytes": 7039,
-      "sha256": "2d847657e8e7bc4caa3c28d28dad8d8df30ee99c6cdebaab1759d56f6d350029"
+      "bytes": 8948,
+      "sha256": "cc608ad502fb669e7b2eeffe32829bda5fe5d953f72eee5e8158f7100e05f1fc"
     },
     "schema/gazetteer.schema.json": {
-      "bytes": 4768,
-      "sha256": "8be2ea3ead737b93bc804ca00043ed7684c2aeb5708ab96f9b3a96e04c27aaa0"
+      "bytes": 4787,
+      "sha256": "61271393b62eb31e049aee251e87589410244814993d93e4c581836e9867d1c6"
     }
   }
 }

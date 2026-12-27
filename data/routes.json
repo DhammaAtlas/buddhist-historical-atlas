@@ -85,6 +85,28 @@
           "summary_en": "Unification of the Sri Lankan Nikāyas (Gal Vihāra inscription) and compilation of standard Pāli sub-commentaries.",
           "summary_si": "ගල් විහාර කතිකාවත මගින් සංඝ සමඟිය ඇති කිරීම සහ ප්‍රමිතිගත පාලි ටීකා සම්පාදනය.",
           "source": "Gal Vihāra Rock Inscription · Cūḷavaṃsa ch. 78"
+        },
+        {
+          "step": 8,
+          "place_id": "mandalay",
+          "era_en": "Historical: 1871 CE (King Mindon)",
+          "era_si": "ඓතිහාසික: ක්‍රි.ව. 1871 (මින්ඩොන් රජු)",
+          "title_en": "Fifth Council (Pañcamasaṅgāyana)",
+          "title_si": "පස්වන ධර්ම සංගායනාව",
+          "summary_en": "Recitation of the Pāli Tipiṭaka by 2,400 elders and inscription of the complete canon on 729 marble stelae at Kuthodaw Pagoda.",
+          "summary_si": "භික්ෂූන් වහන්සේලා 2,400 නමක් එක්ව ත්‍රිපිටකය සංගායනා කර කුතෝඩෝ විහාරයේ ශිලා පුවරු 729ක කොටා සංරක්ෂණය කිරීම.",
+          "source": "Kuthodaw Marble Stelae (1871 CE)"
+        },
+        {
+          "step": 9,
+          "place_id": "yangon",
+          "era_en": "Historical: 1954–1956 CE (2500th Buddha Jayanti)",
+          "era_si": "ඓතිහාසික: ක්‍රි.ව. 1954–1956 (2500 බුද්ධ ජයන්තිය)",
+          "title_en": "Sixth Council (Chaṭṭha Saṅgāyana)",
+          "title_si": "හයවන ධර්ම සංගායනාව (ඡට්ඨ සංගායනාව)",
+          "summary_en": "International Theravāda collation by ~2,500 elders from Myanmar, Sri Lanka, Thailand, Cambodia, and Laos at Mahāpāsāṇa Cave.",
+          "summary_si": "මියන්මාර, ශ්‍රී ලංකා, තායිලන්ත, කාම්බෝජ සහ ලාඕස් මහතෙරුන් වහන්සේලා එක්ව සම්මත ඡට්ඨ සංගායනා ත්‍රිපිටකය සැසඳීම.",
+          "source": "Chaṭṭha Saṅgāyana Proceedings (1954–1956 CE)"
         }
       ]
     }

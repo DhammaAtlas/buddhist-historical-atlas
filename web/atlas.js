@@ -3,14 +3,15 @@
     en: {
       skip: "Skip to atlas",
       title: "Buddhist Historical Atlas",
-      subtitle: "DhammaAtlas v0.2 · 24 Evidence-Tiered Sites",
+      subtitle: "DhammaAtlas v0.3 · 30 Evidence-Tiered Sites",
       themeDay: "Parchment",
       themeNight: "Celestial",
       portalLink: "DhammaAtlas ↗",
       verifyLink: "Verify a Quote ↗",
-      regAll: "All South Asia",
+      regAll: "All Regions",
       regMajjhima: "Majjhimadesa",
       regLanka: "Ancient Sri Lanka",
+      regSea: "Southeast Asia",
       regGandhara: "Gandhāra & NW",
       councilsToggle: "Councils & Transmission",
       legAttested: "Archaeologically attested",
@@ -39,14 +40,15 @@
     si: {
       skip: "සිතියම වෙත යන්න",
       title: "බෞද්ධ ඓතිහාසික සිතියම",
-      subtitle: "DhammaAtlas v0.2 · සාක්ෂි ස්තර ස්ථාන 24",
+      subtitle: "DhammaAtlas v0.3 · සාක්ෂි ස්තර ස්ථාන 30",
       themeDay: "පුස්කොළ තේමාව",
       themeNight: "අඳුරු තේමාව",
       portalLink: "DhammaAtlas ↗",
       verifyLink: "උපුටා දැක්වීම් සත්‍යාපනය ↗",
-      regAll: "දකුණු ආසියාව",
+      regAll: "සියලු කලාප",
       regMajjhima: "මජ්ඣිමදේශය",
       regLanka: "පැරණි ශ්‍රී ලංකාව",
+      regSea: "අග්නිදිග ආසියාව",
       regGandhara: "ගන්ධාරය",
       councilsToggle: "සංගායනා සහ ත්‍රිපිටක සම්ප්‍රේෂණය",
       legAttested: "පුරාවිද්‍යාත්මකව තහවුරුයි",
@@ -75,16 +77,19 @@
   };
 
   const BOUNDS = {
-    all: { lonMin: 69.5, lonMax: 89.2, latMin: 5.2, latMax: 35.6 },
+    all: { lonMin: 69.5, lonMax: 102.5, latMin: 5.2, latMax: 35.6 },
     majjhimadesa: { lonMin: 76.5, lonMax: 87.2, latMin: 22.5, latMax: 29.0 },
     sri_lanka: { lonMin: 79.0, lonMax: 82.4, latMin: 5.7, latMax: 10.1 },
+    southeast_asia: { lonMin: 92.5, lonMax: 102.8, latMin: 12.0, latMax: 24.5 },
     gandhara_northwest: { lonMin: 69.5, lonMax: 77.5, latMin: 29.5, latMax: 36.2 },
   };
 
   // Stylized geographic reference coastlines (orientation only, not political borders).
   const LAND_POLYGONS = [
     [
-      [69.8, 35.3], [76.5, 35.3], [81.0, 30.8], [88.8, 29.8], [88.8, 21.8],
+      [69.8, 35.3], [76.5, 35.3], [81.0, 30.8], [88.8, 29.8], [97.5, 28.2],
+      [102.2, 22.5], [102.2, 13.0], [100.5, 13.4], [99.8, 10.5], [98.4, 10.2],
+      [97.4, 15.8], [95.0, 16.0], [93.2, 19.5], [91.5, 22.2], [88.8, 21.8],
       [86.8, 20.5], [84.9, 19.2], [82.5, 16.5], [80.3, 13.0], [79.8, 10.3],
       [77.5, 8.1], [76.2, 10.0], [74.8, 14.5], [72.8, 19.8], [71.0, 22.8],
       [69.8, 25.0],
@@ -117,6 +122,12 @@
     vesali: [10, -4, "start"],
     mithila: [10, 3, "start"],
     kosambi: [-10, 4, "end"],
+    bagan: [-10, 6, "end"],
+    mandalay: [10, -5, "start"],
+    yangon: [-10, 6, "end"],
+    chiang_mai: [10, -4, "start"],
+    sukhothai: [10, 4, "start"],
+    ayutthaya: [-10, 10, "end"],
   };
 
   const SVG_NS = "http://www.w3.org/2000/svg";
@@ -132,7 +143,7 @@
   let places = [];
   let primaryRoute = null;
   let region = urlParams.get("region") || "all";
-  if (!["all", "majjhimadesa", "sri_lanka", "gandhara_northwest"].includes(region)) region = "all";
+  if (!["all", "majjhimadesa", "sri_lanka", "southeast_asia", "gandhara_northwest"].includes(region)) region = "all";
   let selectedId = (urlParams.get("place") || "uruvela").toLowerCase();
   let lang = urlParams.get("lang") === "si" ? "si" : "en";
   let showCouncils = urlParams.get("layer") === "councils";
@@ -463,12 +474,14 @@
       all: places.length,
       majjhimadesa: places.filter((p) => p.region === "majjhimadesa").length,
       sri_lanka: places.filter((p) => p.region === "sri_lanka").length,
+      southeast_asia: places.filter((p) => p.region === "southeast_asia").length,
       gandhara_northwest: places.filter((p) => p.region === "gandhara_northwest").length,
     };
     const regKeys = {
       regAll: counts.all,
       regMajjhima: counts.majjhimadesa,
       regLanka: counts.sri_lanka,
+      regSea: counts.southeast_asia,
       regGandhara: counts.gandhara_northwest,
     };
     document.querySelectorAll("[data-i18n]").forEach((el) => {

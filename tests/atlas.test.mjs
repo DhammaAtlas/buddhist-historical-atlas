@@ -24,8 +24,8 @@ test('manifest SHA-256 digests and counts match data/places.json, data/routes.js
   const placesDoc = JSON.parse(placesBuf.toString('utf8'));
   const routesDoc = JSON.parse(routesBuf.toString('utf8'));
   assert.equal(placesDoc.places.length, manifest.counts.total_places);
-  assert.equal(placesDoc.places.length, 24);
-  assert.equal(routesDoc.routes[0].stops.length, 7);
+  assert.equal(placesDoc.places.length, 30);
+  assert.equal(routesDoc.routes[0].stops.length, 9);
 });
 
 test('every place maintains strict 3-layer evidence separation and valid South Asian coordinates', () => {
@@ -37,13 +37,13 @@ test('every place maintains strict 3-layer evidence separation and valid South A
     assert.equal(seen.has(p.id), false, `Duplicate ID: ${p.id}`);
     seen.add(p.id);
 
-    assert.ok(['majjhimadesa', 'sri_lanka', 'gandhara_northwest'].includes(p.region), `Bad region: ${p.id}`);
+    assert.ok(['majjhimadesa', 'sri_lanka', 'gandhara_northwest', 'southeast_asia'].includes(p.region), `Bad region: ${p.id}`);
     assert.match(p.names.pi, SINHALA_SCRIPT, `Pāli name must use Sinhala script: ${p.id}`);
     assert.match(p.names.si, SINHALA_SCRIPT, `Sinhala name must use Sinhala script: ${p.id}`);
     assert.ok(p.names.en.length > 0 && p.names.pi_latn.length > 0);
 
-    assert.ok(p.coordinates.lat >= 5 && p.coordinates.lat <= 36, `Latitude out of South Asia bounds: ${p.id}`);
-    assert.ok(p.coordinates.lon >= 68 && p.coordinates.lon <= 92, `Longitude out of South Asia bounds: ${p.id}`);
+    assert.ok(p.coordinates.lat >= 5 && p.coordinates.lat <= 36, `Latitude out of South/SE Asia bounds: ${p.id}`);
+    assert.ok(p.coordinates.lon >= 68 && p.coordinates.lon <= 106, `Longitude out of South/SE Asia bounds: ${p.id}`);
     assert.ok(['site_approximate', 'district_approximate'].includes(p.coordinates.precision));
 
     assert.ok(['attested_in_canon', 'not_in_early_canon'].includes(p.canonical_attestation.status));
@@ -65,8 +65,8 @@ test('uncertainty and post-canonical boundaries are disclosed honestly', () => {
   assert.equal(byId.get('aluvihara').archaeological_horizon.status, 'traditional_identification');
   assert.equal(byId.get('gayasisa').archaeological_horizon.status, 'traditional_identification');
 
-  for (const p of places.filter((x) => x.region === 'sri_lanka')) {
-    assert.equal(p.canonical_attestation.status, 'not_in_early_canon', `Sri Lankan site must not claim early Indian canon: ${p.id}`);
+  for (const p of places.filter((x) => x.region === 'sri_lanka' || x.region === 'southeast_asia')) {
+    assert.equal(p.canonical_attestation.status, 'not_in_early_canon', `Post-canonical site must not claim early Indian canon: ${p.id}`);
   }
   assert.equal(byId.get('sanci').canonical_attestation.status, 'not_in_early_canon');
 });

@@ -25,7 +25,7 @@
         ],
         "properties": {
           "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
-          "region": { "enum": ["majjhimadesa", "sri_lanka", "gandhara_northwest"] },
+          "region": { "enum": ["majjhimadesa", "sri_lanka", "gandhara_northwest", "southeast_asia"] },
           "names": {
             "type": "object",
             "required": ["pi", "pi_latn", "si", "en"],
@@ -51,7 +51,7 @@
             "required": ["lat", "lon", "precision"],
             "properties": {
               "lat": { "type": "number", "minimum": 5, "maximum": 36 },
-              "lon": { "type": "number", "minimum": 68, "maximum": 92 },
+              "lon": { "type": "number", "minimum": 68, "maximum": 106 },
               "precision": { "enum": ["site_approximate", "district_approximate"] }
             },
             "additionalProperties": false

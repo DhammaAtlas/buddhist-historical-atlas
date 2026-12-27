@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scope_note": "24-site South Asian Theravāda historical gazetteer separating early canonical attestations, commentarial/chronicle traditions, and archaeological status. Coordinates are approximate modern reference points, not ancient administrative boundaries.",
+  "scope_note": "30-site South & Southeast Asian Theravāda historical gazetteer separating early canonical attestations, commentarial/chronicle traditions, and archaeological status. Coordinates are approximate modern reference points, not ancient administrative boundaries.",
   "places": [
     {
       "id": "uruvela",
@@ -1016,6 +1016,234 @@
         "status": "archaeologically_attested",
         "summary_en": "Sri Lankan–German excavations at Akurugoda (ancient Māgama) documented an urban citadel and international maritime trade horizon from the 4th century BCE alongside early Brāhmī inscriptions and monumental brick stūpas.",
         "summary_si": "අකුරුගොඩ (පැරණි මාගම) ශ්‍රී ලංකා–ජර්මන් කැණීම්වලින් ක්‍රි.පූ. 4 සියවසේ සිට නාගරික ඇතුළුනුවර, බ්‍රාහ්මී සෙල්ලිපි සහ මහා ස්තූප තහවුරු වී ඇත."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Explore DhammaAtlas Portal",
+          "label_si": "DhammaAtlas ද්වාරය විවෘත කරන්න",
+          "url": "https://dhamma-atlas-nibbana.web.app/"
+        }
+      ]
+    },
+    {
+      "id": "bagan",
+      "region": "southeast_asia",
+      "names": {
+        "pi": "අරිමද්දනපුර",
+        "pi_latn": "Arimaddanapura (Bagan)",
+        "si": "බගන් (අරිමද්දනපුර)",
+        "en": "Bagan (Arimaddanapura)"
+      },
+      "modern_locality": {
+        "en": "Bagan, Mandalay Region, Myanmar",
+        "si": "බගන්, මැන්ඩලේ කලාපය, මියන්මාරය"
+      },
+      "coordinates": { "lat": 21.1717, "lon": 94.8585, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "not_in_early_canon",
+        "summary_en": "Not attested in the early Indian Nikāyas; foundational medieval Theravāda kingdom on the Irrawaddy that standardized Pāli scholarship and monastic ordination links with Sri Lanka.",
+        "summary_si": "මුල් ඉන්දීය නිකාය ග්‍රන්ථවල සඳහන් නොවේ; ඉරවඩි නිම්නයේ පාලි ශාස්ත්‍රීය සම්ප්‍රදාය සහ ශ්‍රී ලංකා ශාසන සබඳතා තහවුරු කළ මධ්‍යකාලීන ථේරවාද රාජධානියයි.",
+        "references": []
+      },
+      "traditional_chronicle": {
+        "summary_en": "Burmese Pāli chronicles (Sāsanavaṃsa) and the Glass Palace Chronicle record King Anawrahta's patronage of Theravāda Tipiṭaka manuscripts and Chapata Thera's 12th-century return from Anurādhapura/Polonnaruwa.",
+        "summary_si": "ශාසනවංශය සහ මියන්මාර වංශකථා අනවරථ රජුගේ ත්‍රිපිටක අනුග්‍රහය සහ 12 වැනි සියවසේ ශ්‍රී ලංකා මහාවිහාර සම්බන්ධතා වාර්තා කරයි.",
+        "sources": ["Sāsanavaṃsa", "Kalyāṇī Inscriptions (1476 CE)"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "UNESCO archaeological plain containing over 2,000 dated brick pagodas and monasteries (11th–13th c. CE), terracotta Jātaka plaques, and the 1113 CE quadrilingual Myazedi inscription in Pāli, Pyu, Mon, and Burmese.",
+        "summary_si": "11–13 සියවස්වල ගඩොල් චෛත්‍ය හා විහාර 2,000කට අධික සංඛ්‍යාවක්, ටෙරාකොටා ජාතක පුවරු සහ ක්‍රි.ව. 1113 මියාසෙඩි චතුර්භාෂා සෙල්ලිපිය පුරාවිද්‍යාත්මකව තහවුරු වී ඇත."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Explore Jātaka Cosmos",
+          "label_si": "ජාතක කොස්මෝස් විවෘත කරන්න",
+          "url": "https://dhamma-atlas-jataka.web.app/"
+        }
+      ]
+    },
+    {
+      "id": "mandalay",
+      "region": "southeast_asia",
+      "names": {
+        "pi": "මණ්ඩලෙ (පඤ්චමසඞ්ගායනා)",
+        "pi_latn": "Mandalay (Kuthodaw / 5th Council)",
+        "si": "මැන්ඩලේ (කුතෝඩෝ / පස්වන සංගායනාව)",
+        "en": "Mandalay (5th Council · Kuthodaw)"
+      },
+      "modern_locality": {
+        "en": "Mandalay, Mandalay Region, Myanmar",
+        "si": "මැන්ඩලේ, මියන්මාරය"
+      },
+      "coordinates": { "lat": 22.0052, "lon": 96.1131, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "not_in_early_canon",
+        "summary_en": "Not in the early Indian canon; landmark 19th-century Theravāda textual-preservation center where the Fifth Buddhist Council codified the Pāli Tipiṭaka in stone.",
+        "summary_si": "මුල් ඉන්දීය පිටක ග්‍රන්ථවල සඳහන් නොවේ; පස්වන ධර්ම සංගායනාව පවත්වා සම්පූර්ණ ත්‍රිපිටකය ශිලා පුවරුවල සංරක්ෂණය කළ 19 වැනි සියවසේ කේන්ද්‍රයයි.",
+        "references": []
+      },
+      "traditional_chronicle": {
+        "summary_en": "In 1871 CE, King Mindon convened 2,400 Theravāda elders for the Fifth Buddhist Council (Pañcamasaṅgāyana) to edit and recite the entire Pāli Tipiṭaka.",
+        "summary_si": "ක්‍රි.ව. 1871 දී මින්ඩොන් රජුගේ අනුග්‍රහයෙන් භික්ෂූන් වහන්සේලා 2,400 නමකගේ සහභාගීත්වයෙන් පස්වන ධර්ම සංගායනාව පැවැත්විණි.",
+        "sources": ["Konbaung Royal Records (1871 CE)", "Kuthodaw Stele Inscriptions"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "729 intact inscribed marble slabs housed in individual white shrines at Kuthodaw Pagoda (UNESCO Memory of the World Register) preserve the complete Fifth Council Tipiṭaka text.",
+        "summary_si": "කුතෝඩෝ විහාර භූමියේ සුරැකිව පවතින ක්‍රි.ව. 1871 ශිලා පුවරු 729 (UNESCO ලෝක මතක උරුමය) සම්පූර්ණ පස්වන සංගායනා ත්‍රිපිටකය සෘජුවම තහවුරු කරයි."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Explore Tipiṭaka Cosmos",
+          "label_si": "ත්‍රිපිටක කොස්මෝස් විවෘත කරන්න",
+          "url": "https://dhamma-atlas-tipitaka.web.app/"
+        }
+      ]
+    },
+    {
+      "id": "yangon",
+      "region": "southeast_asia",
+      "names": {
+        "pi": "ඡට්ඨසඞ්ගායනා (රඞ්ගූන්)",
+        "pi_latn": "Yangon (Kaba Aye / 6th Council)",
+        "si": "යැංගොන් (කබා අයේ / හයවන සංගායනාව)",
+        "en": "Yangon (6th Council · Kaba Aye)"
+      },
+      "modern_locality": {
+        "en": "Kaba Aye (Mahāpāsāṇa Cave), Yangon, Myanmar",
+        "si": "කබා අයේ (මහාපාසාණ ගුහාව), යැංගොන්, මියන්මාරය"
+      },
+      "coordinates": { "lat": 16.8581, "lon": 96.1536, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "not_in_early_canon",
+        "summary_en": "Not in the early Indian canon; site of the modern international Sixth Buddhist Council (Chaṭṭha Saṅgāyana, 1954–1956 CE) that produced the widely used critical Pāli edition.",
+        "summary_si": "මුල් ඉන්දීය පිටක ග්‍රන්ථවල සඳහන් නොවේ; 1954–1956 කාලයේ ජාත්‍යන්තර ඡට්ඨ සංගායනාව පැවැත්වූ ප්‍රධාන ථේරවාද කේන්ද්‍රයයි.",
+        "references": []
+      },
+      "traditional_chronicle": {
+        "summary_en": "Between Vesak 1954 and Vesak 1956 (marking the 2,500th Buddha Jayanti), ~2,500 Theravāda elders from Myanmar, Sri Lanka, Thailand, Cambodia, and Laos collated Burmese, Sinhala, Thai, Khmer, and PTS Tipiṭaka editions.",
+        "summary_si": "1954–1956 බුද්ධ ජයන්ති සමයේ මියන්මාර, ශ්‍රී ලංකා, තායිලන්ත, කාම්බෝජ සහ ලාඕස් මහතෙරුන් වහන්සේලා එක්ව සියලු ත්‍රිපිටක සංස්කරණ සැසඳූ හයවන සංගායනාව මෙහි පැවැත්විණි.",
+        "sources": ["Chaṭṭha Saṅgāyana Proceedings (1954–1956 CE)"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "The purpose-built Mahāpāsāṇa assembly hall at Kaba Aye (modeled symbolically on Rājagaha's Sattapaṇṇi Cave), contemporary published Chaṭṭha Saṅgāyana printings, and the historic Shwedagon complex document the site.",
+        "summary_si": "රජගහනුවර සප්තපර්ණී ගුහාව සිහිගන්වමින් ඉදිකළ මහාපාසාණ ශාලාව සහ සංගායනා මුද්‍රණ සංරක්ෂිතය මෙහි සාක්ෂි සපයයි."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Explore Tipiṭaka Cosmos",
+          "label_si": "ත්‍රිපිටක කොස්මෝස් විවෘත කරන්න",
+          "url": "https://dhamma-atlas-tipitaka.web.app/"
+        }
+      ]
+    },
+    {
+      "id": "sukhothai",
+      "region": "southeast_asia",
+      "names": {
+        "pi": "සුඛොදය",
+        "pi_latn": "Sukhōdaya (Sukhothai)",
+        "si": "සුඛෝතායි (සුඛෝදය)",
+        "en": "Sukhothai (Sukhōdaya)"
+      },
+      "modern_locality": {
+        "en": "Sukhothai Historical Park, Sukhothai Province, Thailand",
+        "si": "සුඛෝතායි ඓතිහාසික උද්‍යානය, තායිලන්තය"
+      },
+      "coordinates": { "lat": 17.0167, "lon": 99.7031, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "not_in_early_canon",
+        "summary_en": "Not in the early Indian canon; pioneering 13th–14th c. CE Thai kingdom that formally adopted the Sri Lankan Mahāvihāra (Laṅkāvaṃsa) forest-monastic Theravāda lineage.",
+        "summary_si": "මුල් ඉන්දීය පිටක ග්‍රන්ථවල සඳහන් නොවේ; 13–14 සියවස්වල ශ්‍රී ලංකා මහාවිහාර (ලංකාවංශ) ථේරවාද සම්ප්‍රදාය පිළිගත් පුරෝගාමී තායි රාජධානියයි.",
+        "references": []
+      },
+      "traditional_chronicle": {
+        "summary_en": "Thai inscriptions and chronicles document King Ramkhamhaeng and King Lithai inviting Sri Lankan-ordained forest elders (Araññavāsī) to Sukhothai.",
+        "summary_si": "රාම්කම්හෙන් සහ ලිතායි රජවරුන් ශ්‍රී ලංකා ආරණ්‍යවාසී සම්ප්‍රදාය සුඛෝතායි වෙත වැඩමවූ ආකාරය සෙල්ලිපි හා වංශකථා දක්වයි.",
+        "sources": ["Ramkhamhaeng Inscription (1292 CE)", "Wat Si Chum Inscriptions"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "UNESCO ruins of Wat Mahathat and Wat Si Chum preserve over 50 finely engraved 14th-century stone Jātaka plaques with inscribed Thai and Pāli captions, confirming direct Theravāda textual transmission.",
+        "summary_si": "වට් මහාතාත් සහ වට් සී චුම් විහාර නටබුන් තුළ පාලි හා තායි විස්තර සහිත 14 වැනි සියවසේ ජාතක කැටයම් ශිලා පුවරු 50කට වැඩි සංඛ්‍යාවක් හමුවී ඇත."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Browse Jātaka Cosmos",
+          "label_si": "ජාතක කොස්මෝස් ගවේෂණය කරන්න",
+          "url": "https://dhamma-atlas-jataka.web.app/"
+        }
+      ]
+    },
+    {
+      "id": "chiang_mai",
+      "region": "southeast_asia",
+      "names": {
+        "pi": "නබ්බිසිපුර",
+        "pi_latn": "Nabbisipura (Chiang Mai / Lanna)",
+        "si": "චියැං මායි (නබ්බිසිපුර / ලන්නා)",
+        "en": "Chiang Mai (Lanna)"
+      },
+      "modern_locality": {
+        "en": "Chiang Mai, Chiang Mai Province, Thailand",
+        "si": "චියැං මායි, තායිලන්තය"
+      },
+      "coordinates": { "lat": 18.7883, "lon": 98.9853, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "not_in_early_canon",
+        "summary_en": "Not in the early Indian canon; golden-age 15th–16th c. CE center of original Pāli literature, sub-commentaries, and Tipiṭaka manuscript revision in Northern Thailand.",
+        "summary_si": "මුල් ඉන්දීය පිටක ග්‍රන්ථවල සඳහන් නොවේ; 15–16 සියවස්වල උතුරු තායිලන්තයේ පාලි සාහිත්‍යය සහ ත්‍රිපිටක ශෝධනය සමෘද්ධිමත් වූ ශාස්ත්‍රීය කේන්ද්‍රයයි.",
+        "references": []
+      },
+      "traditional_chronicle": {
+        "summary_en": "Ratanapañña Thera's Pāli chronicle Jinakālamālī (1516–1527 CE) records King Tilokaraj convening a major Tipiṭaka revision at Wat Chet Yot (Mahābodhārāma) in 1477 CE following Sīhaḷa-gaṇa ordination missions from Sri Lanka.",
+        "summary_si": "රතනපඤ්ඤ හිමියන්ගේ ජිනකාලමාලී පාලි වංශකථාව 1477 දී තිලෝකරාජ රජුගේ අනුග්‍රහයෙන් වට් චෙට් යොට් විහාරයේ සිදු වූ ත්‍රිපිටක සංශෝධනය වාර්තා කරයි.",
+        "sources": ["Jinakālamālī (16th c. CE)", "Cāmadevīvaṃsa"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "Wat Chet Yot (modeled directly on Bodh Gayā's Mahābodhi shrine in 1455 CE), Wat Suan Dok, and dated 15th–16th century Lanna stone inscriptions confirm intensive Sri Lankan–Lanna monastic exchange.",
+        "summary_si": "බුද්ධගයා මහාබෝධි විහාරය අනුව 1455 දී ඉදිකළ වට් චෙට් යොට් විහාරය සහ 15–16 සියවස්වල ලන්නා ශිලා ලේඛන ශ්‍රී ලංකා–ලන්නා ශාසන සබඳතා තහවුරු කරයි."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Explore DhammaAtlas Portal",
+          "label_si": "DhammaAtlas ද්වාරය විවෘත කරන්න",
+          "url": "https://dhamma-atlas-nibbana.web.app/"
+        }
+      ]
+    },
+    {
+      "id": "ayutthaya",
+      "region": "southeast_asia",
+      "names": {
+        "pi": "අයොජ්ඣා",
+        "pi_latn": "Ayojjhā (Ayutthaya)",
+        "si": "අයුත්තයා (අයෝජ්ඣා / සියම්)",
+        "en": "Ayutthaya (Siam)"
+      },
+      "modern_locality": {
+        "en": "Phra Nakhon Si Ayutthaya, Thailand",
+        "si": "අයුත්තයා, තායිලන්තය"
+      },
+      "coordinates": { "lat": 14.3532, "lon": 100.5689, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "not_in_early_canon",
+        "summary_en": "Not in the early Indian canon; major 14th–18th c. CE Theravāda capital that preserved reciprocal ordination links with Sri Lanka.",
+        "summary_si": "මුල් ඉන්දීය පිටක ග්‍රන්ථවල සඳහන් නොවේ; ශ්‍රී ලංකාව සමඟ අන්‍යෝන්‍ය උපසම්පදා සබඳතා පවත්වාගත් 14–18 සියවස්වල සියම් අගනුවරයි.",
+        "references": []
+      },
+      "traditional_chronicle": {
+        "summary_en": "Sri Lankan and Thai chronicles document the 1753 CE mission led by Upāli Thera from Ayutthaya to Kandy at the request of King Kīrti Śrī Rājasinha and Weliwita Saraṇaṅkara Thera, re-establishing higher ordination (Siyam Nikāya) in Sri Lanka.",
+        "summary_si": "කීර්ති ශ්‍රී රාජසිංහ රජු සහ වැලිවිට සරණංකර සංඝරාජ හිමියන්ගේ ආරාධනයෙන් 1753 දී උපාලි මහතෙරුන් අයුත්තයා සිට මහනුවරට වැඩම කර සියම් නිකාය උපසම්පදාව පිහිටුවීම වංශකථා වාර්තා කරයි.",
+        "sources": ["Cūḷavaṃsa ch. 100", "Syāmūpasampadāvata (18th c. CE)"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "UNESCO-listed historic island city with monumental brick chedis, Wat Phra Si Sanphet, Wat Mahathat, and surviving royal monastic records.",
+        "summary_si": "වට් ප්‍රා සී සන්පෙට් සහ වට් මහාතාත් ඇතුළු UNESCO ලෝක උරුම විහාර සංකීර්ණ සහ ඓතිහාසික ලේඛන ස්ථානය තහවුරු කරයි."
       },
       "linked_explorers": [
         {

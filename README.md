@@ -1,6 +1,6 @@
 # Buddhist Historical Atlas (`@dhamma-atlas/historical-atlas`)
 
-> **Status:** Active v0.2 (Public, Offline-Ready PWA) · 24 evidence-tiered South Asian Buddhist sites + Buddhist Councils & Tipiṭaka Transmission overlay
+> **Status:** Active v0.3 (Public, Offline-Ready PWA) · 30 evidence-tiered South & Southeast Asian Theravāda sites + 9-stop Buddhist Councils & Tipiṭaka Transmission overlay
 
 - **Live Atlas (Firebase Hosting):** https://dhamma-atlas-historical.web.app/
 - **Live Atlas (GitHub Pages):** https://dhammaatlas.github.io/buddhist-historical-atlas/
@@ -8,18 +8,19 @@
 
 An evidence-first historical and geographic atlas mapping classical Buddhist places across **Majjhimadesa**, **Gandhāra & Northwest**, and **Ancient Sri Lanka**, keeping early canonical attestations, commentarial/chronicle traditions, and archaeological status visibly separated.
 
-## Gazetteer Coverage (v0.2 · 24 Sites)
+## Gazetteer Coverage (v0.3 · 30 Sites)
 
 | Region | Sites | Examples & Honest Boundaries |
 | --- | ---: | --- |
 | **Majjhimadesa** | 15 | Uruvelā (`ud1.1#s02`), Gayāsīsa *(traditional identification)*, Isipatana, Bārāṇasī (`ja5`/`ja7`), Kosambī, Sāketa, Sāvatthī (`ja13`), Rājagaha, Pāṭaliputta, Sāñcī *(not in early canon)*, Lumbinī, Kapilavatthu *(debated: Tilaurakot vs. Piprahwa)*, Mithilā *(debated: Janakpur vs. Balirajgarh)*, Vesālī, Kusinārā |
 | **Gandhāra & Northwest** | 1 | Takkasilā (Taxila, Vinaya Mahāvagga VIII & Jātaka learning hub) |
-| **Ancient Sri Lanka** | 8 | Anurādhapura, Mihintale, Aluvihāra *(traditional identification)*, Dambulla, Polonnaruwa, Mahiyaṅgaṇa, Kalyāṇī, Tissamahārāma *(all Sri Lankan sites explicitly marked `not_in_early_canon`)* |
+| **Ancient Sri Lanka** | 8 | Anurādhapura, Mihintale, Aluvihāra *(traditional identification)*, Dambulla, Polonnaruwa, Mahiyaṅgaṇa, Kalyāṇī, Tissamahārāma *(all marked `not_in_early_canon`)* |
+| **Southeast Asia** | 6 | Bagan, Mandalay *(5th Council, 1871)*, Yangon *(6th Council, 1954–56)*, Sukhothai, Chiang Mai, Ayutthaya *(all marked `not_in_early_canon`)* |
 
 ## Councils & Tipiṭaka Transmission Overlay (`data/routes.json`)
 
-Toggleable 7-step Theravāda textual transmission overlay (`?layer=councils`):
-1. **Rājagaha** (First Council) → 2. **Vesālī** (Second Council) → 3. **Pāṭaliputta** (Third Council) → 4. **Sāñcī / Vedisagiri** → 5. **Mihintale / Anurādhapura** → 6. **Aluvihāra** (palm-leaf writing down of the Tipiṭaka) → 7. **Polonnaruwa** (12th c. CE Saṅgha unification & Ṭīkā synthesis). Displayed with an explicit historical-synthesis disclaimer.
+Toggleable 9-step Theravāda textual transmission overlay (`?layer=councils`):
+1. **Rājagaha** (1st Council) → 2. **Vesālī** (2nd Council) → 3. **Pāṭaliputta** (3rd Council) → 4. **Sāñcī / Vedisagiri** → 5. **Mihintale / Anurādhapura** → 6. **Aluvihāra** (palm-leaf writing down) → 7. **Polonnaruwa** (12th c. CE Saṅgha unification & Ṭīkā synthesis) → 8. **Mandalay** (5th Council, 729 marble stelae, 1871) → 9. **Yangon** (6th Council / Chaṭṭha Saṅgāyana, 1954–56). Displayed with an explicit historical-synthesis disclaimer.
 
 ## Three-Layer Evidence Standard
 
