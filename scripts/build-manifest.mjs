@@ -56,6 +56,7 @@ function main() {
   };
 
   const nextText = JSON.stringify(manifest, null, 2) + '\n';
+  const webPlacesPath = path.join(ROOT, 'web/places.json');
   if (CHECK_ONLY) {
     if (!fs.existsSync(manifestPath)) {
       throw new Error('Missing data/manifest.json; run "npm run build".');
@@ -64,12 +65,16 @@ function main() {
     if (current !== nextText) {
       throw new Error('data/manifest.json is out of sync; run "npm run build".');
     }
+    if (!fs.existsSync(webPlacesPath) || Buffer.compare(fs.readFileSync(webPlacesPath), placesBuf) !== 0) {
+      throw new Error('web/places.json is out of sync with data/places.json; run "npm run build".');
+    }
     console.log(`Verified manifest: ${placesDoc.places.length} pilot sites (SHA-256 exact match).`);
     return;
   }
 
   fs.writeFileSync(manifestPath, nextText, 'utf8');
-  console.log(`Built data/manifest.json (${placesDoc.places.length} pilot sites).`);
+  fs.writeFileSync(webPlacesPath, placesBuf);
+  console.log(`Built data/manifest.json and synced web/places.json (${placesDoc.places.length} pilot sites).`);
 }
 
 main();

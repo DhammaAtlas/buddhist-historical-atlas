@@ -1,6 +1,10 @@
 # Buddhist Historical Atlas (`@dhamma-atlas/historical-atlas`)
 
-> **Status:** Active v0.1 Pilot (Private) · 12 evidence-tiered South Asian Buddhist sites
+> **Status:** Active v0.1 Pilot (Public) · 12 evidence-tiered South Asian Buddhist sites
+
+- **Live Atlas (Firebase Hosting):** https://dhamma-atlas-historical.web.app/
+- **Live Atlas (GitHub Pages):** https://dhammaatlas.github.io/buddhist-historical-atlas/
+- **Deep-link examples:** [`?place=uruvela`](https://dhamma-atlas-historical.web.app/?place=uruvela) · [`?place=kapilavatthu`](https://dhamma-atlas-historical.web.app/?place=kapilavatthu) · [`?place=anuradhapura&lang=si`](https://dhamma-atlas-historical.web.app/?place=anuradhapura&lang=si)
 
 An evidence-first historical and geographic atlas mapping classical Buddhist places across **Majjhimadesa** and **Ancient Sri Lanka**, keeping early canonical attestations, commentarial/chronicle traditions, and archaeological status visibly separated.
 

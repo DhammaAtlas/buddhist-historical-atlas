@@ -88,10 +88,12 @@
   const themeBtn = document.getElementById("theme-toggle");
   const themeIcon = document.getElementById("theme-icon");
 
+  const urlParams = new URLSearchParams(window.location.search);
   let places = [];
-  let region = "all";
-  let selectedId = "uruvela";
-  let lang = "en";
+  let region = urlParams.get("region") || "all";
+  if (!["all", "majjhimadesa", "sri_lanka"].includes(region)) region = "all";
+  let selectedId = (urlParams.get("place") || "uruvela").toLowerCase();
+  let lang = urlParams.get("lang") === "si" ? "si" : "en";
   let theme = "dark";
 
   function project(lat, lon) {
@@ -321,18 +323,31 @@
   });
 
   async function boot() {
-    for (const url of ["../data/places.json", "./places.json"]) {
+    document.querySelectorAll("[data-lang]").forEach((b) =>
+      b.setAttribute("aria-pressed", String(b.dataset.lang === lang))
+    );
+    document.querySelectorAll("[data-region]").forEach((b) =>
+      b.setAttribute("aria-pressed", String(b.dataset.region === region))
+    );
+    for (const url of ["./places.json", "../data/places.json"]) {
       try {
         const res = await fetch(url);
         if (res.ok) {
           const doc = await res.json();
           places = doc.places || [];
+          const match = places.find((p) => p.id === selectedId);
+          if (match && region !== "all" && match.region !== region) {
+            region = match.region;
+            document.querySelectorAll("[data-region]").forEach((b) =>
+              b.setAttribute("aria-pressed", String(b.dataset.region === region))
+            );
+          }
           renderAll();
           return;
         }
       } catch (_) {}
     }
-    detailEl.textContent = "Unable to load pilot gazetteer data/places.json.";
+    detailEl.textContent = "Unable to load pilot gazetteer places.json.";
   }
 
   boot();
