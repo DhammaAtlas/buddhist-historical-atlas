@@ -1,6 +1,6 @@
 {
   "name": "@dhamma-atlas/historical-atlas",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "Evidence-tiered historical and geographic atlas mapping classical Buddhist sites, textual provenance, and archaeological status.",

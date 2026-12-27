@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scope_note": "Pilot 12-site historical gazetteer separating early canonical attestations, commentarial/chronicle traditions, and archaeological status. Coordinates are approximate modern reference points, not ancient administrative boundaries.",
+  "scope_note": "24-site South Asian Theravāda historical gazetteer separating early canonical attestations, commentarial/chronicle traditions, and archaeological status. Coordinates are approximate modern reference points, not ancient administrative boundaries.",
   "places": [
     {
       "id": "uruvela",
@@ -44,6 +44,51 @@
           "label_en": "Inspect Dependent Origination in Tipiṭaka Cosmos",
           "label_si": "ත්‍රිපිටක කොස්මෝස්හි පටිච්චසමුප්පාදය බලන්න",
           "url": "https://dhamma-atlas-tipitaka.web.app/?node=dependent_origination"
+        }
+      ]
+    },
+    {
+      "id": "gayasisa",
+      "region": "majjhimadesa",
+      "names": {
+        "pi": "ගයාසීස",
+        "pi_latn": "Gayāsīsa",
+        "si": "ගයාශීර්ෂය (බ්‍රහ්මයෝනි පර්වතය)",
+        "en": "Gayāsīsa (Gayā Head)"
+      },
+      "modern_locality": {
+        "en": "Brahmayoni Hill, Gaya, Bihar, India",
+        "si": "බ්‍රහ්මයෝනි පර්වතය, ගයා, බිහාර්, ඉන්දියාව"
+      },
+      "coordinates": { "lat": 24.7779, "lon": 84.9885, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "attested_in_canon",
+        "summary_en": "Attested in the Vinaya Mahāvagga and Saṃyutta Nikāya (Ādittapariyāya Sutta, SN 35.28) as the hill near Gayā where the Fire Discourse was delivered to the former jaṭila ascetics.",
+        "summary_si": "විනය මහාවග්ගයේ සහ සංයුත්ත නිකායේ (ආදිත්තපරියාය සූත්‍රය, SN 35.28) පුරාණ ජටිල පිරිසට ධර්ම දේශනා කළ ගයා අසල පර්වතය ලෙස සඳහන් වේ.",
+        "references": [
+          {
+            "corpus": "tipitaka-knowledge-graph",
+            "ref": "dukkha",
+            "label": "Dukkha & Sense-Base Liberation (Tipiṭaka Cosmos)",
+            "url": "https://dhamma-atlas-tipitaka.web.app/?node=dukkha"
+          }
+        ]
+      },
+      "traditional_chronicle": {
+        "summary_en": "Commentaries describe Gayāsīsa as a flat elephant-head-shaped rocky plateau near Gayā; also associated in Vinaya accounts with Devadatta's temporary schism community.",
+        "summary_si": "අටුවා විස්තර අනුව ගයා අසල ඇත් හිසක හැඩය ගත් ශිලා තලාවක් වන අතර විනය කතාවල දේවදත්ත සංඝභේදය සමඟද සඳහන් වේ.",
+        "sources": ["Vinaya Mahāvagga I", "Sāratthappakāsinī"]
+      },
+      "archaeological_horizon": {
+        "status": "traditional_identification",
+        "summary_en": "Traditionally identified with Brahmayoni Hill overlooking modern Gayā, matching Xuanzang's later pilgrimage itinerary, though no Mauryan inscription at the summit names Gayāsīsa directly.",
+        "summary_si": "නූතන ගයා නගරය අසල බ්‍රහ්මයෝනි පර්වතය ලෙස සම්ප්‍රදායිකව හඳුනාගන්නා නමුත් එම කඳු මුදුනේ 'ගයාසීස' නම සඳහන් මෞර්ය සෙල්ලිපියක් හමුවී නැත."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Explore Nibbāna in Tipiṭaka Cosmos",
+          "label_si": "ත්‍රිපිටක කොස්මෝස්හි නිබ්බාණ සංකල්පය",
+          "url": "https://dhamma-atlas-tipitaka.web.app/?node=nibbana"
         }
       ]
     },
@@ -144,6 +189,96 @@
       ]
     },
     {
+      "id": "kosambi",
+      "region": "majjhimadesa",
+      "names": {
+        "pi": "කොසම්බී",
+        "pi_latn": "Kosambī (Ghositārāma)",
+        "si": "කොසඹෑනුවර (ඝෝසිතාරාමය)",
+        "en": "Kosambī (Kaushambi)"
+      },
+      "modern_locality": {
+        "en": "Kosam, Kaushambi District, Uttar Pradesh, India",
+        "si": "කෝසම්, කෞශාම්බි දිස්ත්‍රික්කය, උත්තර ප්‍රදේශ්, ඉන්දියාව"
+      },
+      "coordinates": { "lat": 25.3442, "lon": 81.3924, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "attested_in_canon",
+        "summary_en": "Capital of the Vaṃsa (Vatsa) kingdom on the Yamunā; attested in Vinaya Mahāvagga X, Kosambiya Sutta (MN 48), and Udāna as the site of Ghositārāma and the well-known monastic dispute.",
+        "summary_si": "යමුනා නදී තීරයේ වත්ස රටේ අගනුවර; විනය මහාවග්ගය, කෝසම්බිය සූත්‍රය (MN 48) සහ උදාන පාළියේ ඝෝසිතාරාමය හා සංඝ විවාදයට සම්බන්ධ ස්ථානය ලෙස සඳහන් වේ.",
+        "references": [
+          {
+            "corpus": "tipitaka-knowledge-graph",
+            "ref": "sangha",
+            "label": "Saṅgha Harmony & Discipline (Tipiṭaka Cosmos)",
+            "url": "https://dhamma-atlas-tipitaka.web.app/?node=sangha"
+          }
+        ]
+      },
+      "traditional_chronicle": {
+        "summary_en": "Commentaries recount the patronage of banker Ghosita, King Udena, and Queen Sāmāvatī, and the Buddha's solitary ninth rains retreat in the Pārileyyaka forest.",
+        "summary_si": "ඝෝසිත සිටුතුමා, උදේනි රජු සහ සාමාවතී දේවියගේ අනුග්‍රහය මෙන්ම පාරිලෙය්‍ය වනගත වස් කාලය අටුවා විස්තර කරයි.",
+        "sources": ["Dhammapada-aṭṭhakathā", "Udāna-aṭṭhakathā"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "Massive ramparts along the Yamunā, an Aśokan pillar, and excavated monastic ruins yielding inscribed stone tablets explicitly naming 'Ghositārāma' confirm the site's identity.",
+        "summary_si": "යමුනා තීරයේ විශාල කොටුපවුරු, අශෝක ටැඹ සහ 'ඝෝසිතාරාම' නම සඳහන් සෙල්ලිපි හමුවීමෙන් ස්ථානය පුරාවිද්‍යාත්මකව තහවුරු වී ඇත."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Explore Mettā in Tipiṭaka Cosmos",
+          "label_si": "ත්‍රිපිටක කොස්මෝස්හි මෙත්තා සංකල්පය",
+          "url": "https://dhamma-atlas-tipitaka.web.app/?node=metta"
+        }
+      ]
+    },
+    {
+      "id": "saketa",
+      "region": "majjhimadesa",
+      "names": {
+        "pi": "සාකෙත",
+        "pi_latn": "Sāketa (Añjanavana)",
+        "si": "සාකේතනුවර (අඤ්ජනවනය)",
+        "en": "Sāketa (Ayodhyā)"
+      },
+      "modern_locality": {
+        "en": "Ayodhya District, Uttar Pradesh, India",
+        "si": "අයෝධ්‍යා දිස්ත්‍රික්කය, උත්තර ප්‍රදේශ්, ඉන්දියාව"
+      },
+      "coordinates": { "lat": 26.7922, "lon": 82.1998, "precision": "district_approximate" },
+      "canonical_attestation": {
+        "status": "attested_in_canon",
+        "summary_en": "Major city of Kosala listed among the six great cities in DN 16; setting of the Rathavinīta Sutta's relay-chariot simile (MN 24) and discourses at Añjanavana Deer Park.",
+        "summary_si": "මහාපරිනිබ්බාන සූත්‍රයේ මහා නගර හයෙන් එකක් ලෙසත්, රථවිනීත සූත්‍රය (MN 24) සහ අඤ්ජනවන දේශනා ස්ථානය ලෙසත් පිටකයේ සඳහන් වේ.",
+        "references": [
+          {
+            "corpus": "tipitaka-knowledge-graph",
+            "ref": "sila",
+            "label": "Sīla & Stages of Purification (Tipiṭaka Cosmos)",
+            "url": "https://dhamma-atlas-tipitaka.web.app/?node=sila"
+          }
+        ]
+      },
+      "traditional_chronicle": {
+        "summary_en": "Commentaries identify Sāketa as the home of lay patron Visākhā's father Dhanañjaya and a regular stop on the highway linking Sāvatthī to the Ganges valley.",
+        "summary_si": "විශාඛා මහා උපාසිකාවගේ පියා වූ ධනංජය සිටුතුමාගේ නගරය සහ සැවැත්නුවර සම්බන්ධ ප්‍රධාන මාර්ග නගරයක් ලෙස අටුවා දක්වයි.",
+        "sources": ["Papañcasūdanī", "Dhammapada-aṭṭhakathā"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "Stratified Northern Black Polished Ware levels and early historic urban fortifications along the Sarayū (Ghaghara) River confirm early Kosalan urban occupation.",
+        "summary_si": "සරයූ නදී තීරයේ කැණීම්වලින් මුල් කෝසල නාගරික ස්තර (NBPW) සහ පැරණි කොටුපවුරු සාධක තහවුරු වී ඇත."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Explore Sīla in Tipiṭaka Cosmos",
+          "label_si": "ත්‍රිපිටක කොස්මෝස්හි සීල සංකල්පය",
+          "url": "https://dhamma-atlas-tipitaka.web.app/?node=sila"
+        }
+      ]
+    },
+    {
       "id": "savatthi",
       "region": "majjhimadesa",
       "names": {
@@ -230,6 +365,89 @@
           "label_en": "Explore Saṅgha in Tipiṭaka Cosmos",
           "label_si": "ත්‍රිපිටක කොස්මෝස්හි සංඝ සංකල්පය",
           "url": "https://dhamma-atlas-tipitaka.web.app/?node=sangha"
+        }
+      ]
+    },
+    {
+      "id": "pataliputta",
+      "region": "majjhimadesa",
+      "names": {
+        "pi": "පාටලිපුත්ත",
+        "pi_latn": "Pāṭaliputta (Pāṭaligāma)",
+        "si": "පාටලීපුත්‍රය (පැට්නා)",
+        "en": "Pāṭaliputta (Patna)"
+      },
+      "modern_locality": {
+        "en": "Patna (Kumrahar), Bihar, India",
+        "si": "පැට්නා (කුම්රහාර්), බිහාර්, ඉන්දියාව"
+      },
+      "coordinates": { "lat": 25.5941, "lon": 85.1376, "precision": "district_approximate" },
+      "canonical_attestation": {
+        "status": "attested_in_canon",
+        "summary_en": "Attested in the Mahāparinibbāna Sutta (DN 16) and Udāna 8.6 as the fortified river village Pāṭaligāma being built by Magadhan ministers Sunīdha and Vassakāra.",
+        "summary_si": "මහාපරිනිබ්බාන සූත්‍රයේ (DN 16) සහ උදාන 8.6 හි මගධ අමාත්‍යවරුන් විසින් ගොඩනඟන ලද පාටලිගාමය ලෙස සඳහන් වේ.",
+        "references": [
+          {
+            "corpus": "tipitaka-knowledge-graph",
+            "ref": "dhamma",
+            "label": "Dhamma Transmission Hub (Tipiṭaka Cosmos)",
+            "url": "https://dhamma-atlas-tipitaka.web.app/?node=dhamma"
+          }
+        ]
+      },
+      "traditional_chronicle": {
+        "summary_en": "Pāli commentaries and Sri Lankan chronicles place the Third Buddhist Council (Tatiyasaṅgīti) under Emperor Aśoka and Moggaliputta-Tissa at Asokārāma here, preceding the missions to nine regions including Tambapaṇṇi.",
+        "summary_si": "අටුවා සහ වංශකථා අනුව අශෝක අධිරාජයාගේ අනුග්‍රහයෙන් මොග්ගලීපුත්ත තිස්ස මහරහතන් වහන්සේගේ ප්‍රධානත්වයෙන් තෙවන ධර්ම සංගායනාව අශෝකාරාමයේ පැවැත්වී නව දේශයකට ධර්ම දූතයන් පිටත් කර හරින ලදී.",
+        "sources": ["Samantapāsādikā", "Dīpavaṃsa", "Mahāvaṃsa ch. 5 & 12"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "Excavations at Kumrahar and Bulandibagh uncovered the Mauryan wooden palisade and polished sandstone 80-pillared hall of imperial Pāṭaliputra.",
+        "summary_si": "කුම්රහාර් සහ බුලන්දිබාග් කැණීම්වලින් මෞර්ය යුගයේ දැව පවුරු සහ ඔපදැමූ වැලිගල් කුළුණු ශාලාව තහවුරු වී ඇත."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Explore Dhamma in Tipiṭaka Cosmos",
+          "label_si": "ත්‍රිපිටක කොස්මෝස්හි ධම්ම සංකල්පය",
+          "url": "https://dhamma-atlas-tipitaka.web.app/?node=dhamma"
+        }
+      ]
+    },
+    {
+      "id": "sanci",
+      "region": "majjhimadesa",
+      "names": {
+        "pi": "වෙදිසගිරි",
+        "pi_latn": "Vedisagiri (Sāñcī / Kākanāva)",
+        "si": "වේදිසගිරි (සාංචි)",
+        "en": "Sāñcī (Vedisagiri)"
+      },
+      "modern_locality": {
+        "en": "Sanchi, Raisen District, Madhya Pradesh, India",
+        "si": "සාංචි, රයිසෙන් දිස්ත්‍රික්කය, මධ්‍ය ප්‍රදේශ්, ඉන්දියාව"
+      },
+      "coordinates": { "lat": 23.4793, "lon": 77.7398, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "not_in_early_canon",
+        "summary_en": "Not attested in the early Indian Nikāyas; emerges prominently in the Mauryan archaeological record and the Sri Lankan Vaṃsa narrative of the mission to Sri Lanka.",
+        "summary_si": "මුල් ඉන්දීය නිකාය ග්‍රන්ථවල සඳහන් නොවේ; මෞර්ය යුගයේ පුරාවිද්‍යාත්මක කේන්ද්‍රයක් ලෙසත් ශ්‍රී ලංකා ධර්ම දූත ගමනේ වංශකථා ස්ථානයක් ලෙසත් ප්‍රකටය.",
+        "references": []
+      },
+      "traditional_chronicle": {
+        "summary_en": "Mahāvaṃsa (ch. 13) describes Mahinda Thera staying at the monastery on Vedisagiri (near Vidiśā, home of his mother Devī) immediately before departing for Sri Lanka.",
+        "summary_si": "මහාවංශයේ (13 පරිච්ඡේදය) මිහිඳු හිමියන් ශ්‍රී ලංකාවට වැඩම කිරීමට පෙර තම මෑණියන් වූ දේවීගේ ප්‍රදේශයේ වේදිසගිරි විහාරයේ වැඩසිටි බව සඳහන් වේ.",
+        "sources": ["Mahāvaṃsa ch. 13", "Samantapāsādikā"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "Mauryan brick core of the Great Stūpa, Aśokan schism-edict pillar, Brāhmī donative inscriptions naming 'Kākanāva', and Stūpa 3 reliquaries inscribed for Sāriputta and Mahāmoggallāna.",
+        "summary_si": "මහා ස්තූපයේ මෞර්ය ගඩොල් හරය, අශෝක ටැම් ලිපිය, 'කාකනාව' සඳහන් බ්‍රාහ්මී ලිපි සහ සැරියුත්-මුගලන් ධාතු කරඬු සෙල්ලිපි පුරාවිද්‍යාත්මකව තහවුරු වී ඇත."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Explore Sāriputta in Tipiṭaka Cosmos",
+          "label_si": "ත්‍රිපිටක කොස්මෝස්හි සාරිපුත්ත තෙරණුවෝ",
+          "url": "https://dhamma-atlas-tipitaka.web.app/?node=sariputta"
         }
       ]
     },
@@ -324,6 +542,51 @@
       ]
     },
     {
+      "id": "mithila",
+      "region": "majjhimadesa",
+      "names": {
+        "pi": "මිථිලා",
+        "pi_latn": "Mithilā (Videha)",
+        "si": "මිථිලානුවර (විදේහ)",
+        "en": "Mithilā (Videha)"
+      },
+      "modern_locality": {
+        "en": "Debated: Janakpur (Madhesh, Nepal) vs. Balirajgarh / Tirhut sites (Bihar, India)",
+        "si": "විවාදාත්මක හඳුනාගැනීම: ජනක්පූර් (නේපාලය) සහ බලිරාජ්ගාර් / ත්‍රිහුට් (බිහාර්, ඉන්දියාව)"
+      },
+      "coordinates": { "lat": 26.7271, "lon": 85.9263, "precision": "district_approximate" },
+      "canonical_attestation": {
+        "status": "attested_in_canon",
+        "summary_en": "Ancient capital of the Videha janapada attested in Majjhima Nikāya (Makhādeva Sutta MN 83, Brahmāyu Sutta MN 91) and central to major Jātaka tales.",
+        "summary_si": "මජ්ඣිම නිකායේ (මඛාදේව සූත්‍රය MN 83, බ්‍රහ්මායු සූත්‍රය MN 91) සහ ප්‍රධාන ජාතක කතාවල විදේහ රටේ අගනුවර ලෙස සඳහන් වේ.",
+        "references": [
+          {
+            "corpus": "jataka-knowledge-graph",
+            "ref": "ja9",
+            "label": "JA9 Makhādeva Jātaka (Mithilā setting)",
+            "url": "https://dhamma-atlas-jataka.web.app/?story=ja9"
+          }
+        ]
+      },
+      "traditional_chronicle": {
+        "summary_en": "Jātaka commentaries locate King Makhādeva, Mahājanaka, and Mahosadha's court at Mithilā in Videha.",
+        "summary_si": "මඛාදේව, මහාජනක සහ මහෞෂධ පණ්ඩිත කතා පුවත් විදේහ රටේ මිථිලානුවර පසුබිම් කරගනී.",
+        "sources": ["Jātaka-aṭṭhakathā", "Papañcasūdanī"]
+      },
+      "archaeological_horizon": {
+        "status": "debated",
+        "summary_en": "While traditional geography associates Mithilā with modern Janakpur in Nepal, archaeologists also point to early fortified Mauryan/Śuṅga urban remains at Balirajgarh in Madhubani District, Bihar; no decisive epigraphic identification settles the ancient citadel.",
+        "summary_si": "සම්ප්‍රදායික භූගෝල විද්‍යාව නේපාලයේ ජනක්පූර් වෙත යොමු වුවද පුරාවිද්‍යාඥයන් බිහාරයේ බලිරාජ්ගාර් කොටුපවුරු ද යෝජනා කරන බැවින් නිශ්චිත ස්ථානය තවමත් විවාදාත්මකය."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Open JA9 in Jātaka Cosmos",
+          "label_si": "ජාතක කොස්මෝස්හි JA9 බලන්න",
+          "url": "https://dhamma-atlas-jataka.web.app/?story=ja9"
+        }
+      ]
+    },
+    {
       "id": "vesali",
       "region": "majjhimadesa",
       "names": {
@@ -410,6 +673,51 @@
           "label_en": "Explore Nibbāna in Tipiṭaka Cosmos",
           "label_si": "ත්‍රිපිටක කොස්මෝස්හි නිබ්බාණ සංකල්පය",
           "url": "https://dhamma-atlas-tipitaka.web.app/?node=nibbana"
+        }
+      ]
+    },
+    {
+      "id": "takkasila",
+      "region": "gandhara_northwest",
+      "names": {
+        "pi": "තක්කසිලා",
+        "pi_latn": "Takkasilā (Taxila)",
+        "si": "තක්ෂිලාව (ටැක්සිලා)",
+        "en": "Takkasilā (Taxila)"
+      },
+      "modern_locality": {
+        "en": "Taxila, Rawalpindi District, Punjab, Pakistan",
+        "si": "ටැක්සිලා, රාවල්පිණ්ඩි දිස්ත්‍රික්කය, පන්ජාබ්, පකිස්ථානය"
+      },
+      "coordinates": { "lat": 33.7458, "lon": 72.7872, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "attested_in_canon",
+        "summary_en": "Capital of Gandhāra attested in Vinaya Mahāvagga VIII (where physician Jīvaka Komārabhacca studied medicine) and pervasive across the Jātaka commentary corpus as South Asia's premier center of learning.",
+        "summary_si": "විනය මහාවග්ගයේ (ජීවක වෛද්‍යතුමා ඉගෙනගත් ස්ථානය ලෙස) සහ බොහෝ ජාතක අටුවා කතාවල දිසාපාමොක් ආචාර්යවරුන්ගේ ප්‍රධාන විද්‍යාපීඨය ලෙස සඳහන් වේ.",
+        "references": [
+          {
+            "corpus": "jataka-knowledge-graph",
+            "ref": "ja28",
+            "label": "Jātaka Cosmos (Takkasilā scholarship settings)",
+            "url": "https://dhamma-atlas-jataka.web.app/"
+          }
+        ]
+      },
+      "traditional_chronicle": {
+        "summary_en": "Jātaka commentaries repeatedly depict princes and brahmin students from Bārāṇasī and Rājagaha travelling to Takkasilā to master the eighteen arts under renowned teachers.",
+        "summary_si": "බරණැස සහ රජගහනුවර කුමාරවරුන් ශිල්ප හැදෑරීමට තක්ෂිලාවට ගිය බව ජාතක අටුවා නිරන්තරයෙන් දක්වයි.",
+        "sources": ["Vinaya Mahāvagga VIII", "Jātaka-aṭṭhakathā"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "Extensive UNESCO-listed urban mounds at Bhir Mound (6th–2nd c. BCE), Sirkap, and the Dharmarājikā Stūpa monastic complex with Kharoṣṭhī inscriptions confirm continuous Gandhāran urban and Buddhist prominence.",
+        "summary_si": "භීර් ගොඩැල්ල (ක්‍රි.පූ. 6–2 සියවස්), සිර්කැප් සහ ධර්මරාජික ස්තූප සංකීර්ණයේ ඛරෝෂ්ඨි සෙල්ලිපි ගන්ධාරයේ ප්‍රධාන නාගරික හා බෞද්ධ කේන්ද්‍රය තහවුරු කරයි."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Browse Jātaka Cosmos",
+          "label_si": "ජාතක කොස්මෝස් ගවේෂණය කරන්න",
+          "url": "https://dhamma-atlas-jataka.web.app/"
         }
       ]
     },
@@ -524,6 +832,196 @@
           "label_en": "Explore BJT Tipiṭaka Cosmos",
           "label_si": "ත්‍රිපිටක කොස්මෝස් විවෘත කරන්න",
           "url": "https://dhamma-atlas-tipitaka.web.app/"
+        }
+      ]
+    },
+    {
+      "id": "dambulla",
+      "region": "sri_lanka",
+      "names": {
+        "pi": "ජම්බුකොලලෙන",
+        "pi_latn": "Jambukolalena (Dambulla)",
+        "si": "දඹුල්ල රජමහා විහාරය",
+        "en": "Dambulla (Jambukolalena)"
+      },
+      "modern_locality": {
+        "en": "Dambulla, Matale District, Central Province, Sri Lanka",
+        "si": "දඹුල්ල, මාතලේ දිස්ත්‍රික්කය, මධ්‍යම පළාත, ශ්‍රී ලංකාව"
+      },
+      "coordinates": { "lat": 7.8567, "lon": 80.6492, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "not_in_early_canon",
+        "summary_en": "Not attested in the early Indian Nikāyas; a major Sri Lankan cave-monastery complex from the early Anurādhapura period onward.",
+        "summary_si": "මුල් ඉන්දීය නිකාය ග්‍රන්ථවල සඳහන් නොවේ; මුල් අනුරාධපුර යුගයේ සිට අඛණ්ඩව පැවති ශ්‍රී ලංකාවේ ප්‍රධාන ලෙන් විහාර සංකීර්ණයකි.",
+        "references": []
+      },
+      "traditional_chronicle": {
+        "summary_en": "Chronicles and later royal records associate the cave sanctuary with King Vaṭṭagāmaṇī Abhaya's refuge in the 1st century BCE and major 12th-century restorations under Nissankamalla.",
+        "summary_si": "වංශකථා සහ රාජකීය සම්ප්‍රදාය වළගම්බා රජුගේ සැඟව සිටි සමය සහ 12 වැනි සියවසේ නිශ්ශංකමල්ල රජුගේ ප්‍රතිසංස්කරණ සමඟ සම්බන්ධ කරයි.",
+        "sources": ["Rājāvaliya", "Nissankamalla Inscription (12th c. CE)"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "Early Brāhmī drip-ledge donor inscriptions (3rd–1st c. BCE) across the rock shelters, the 12th-century Polonnaruwa inscription, and extensive Kandyan-period murals confirm over two millennia of continuous monastic use.",
+        "summary_si": "ක්‍රි.පූ. 3–1 සියවස්වල බ්‍රාහ්මී කටාරම් ලෙන් ලිපි, 12 වැනි සියවසේ සෙල්ලිපිය සහ බිතුසිතුවම් ස්තර මගින් සහස්‍ර දෙකකට වැඩි අඛණ්ඩ විහාර ඉතිහාසය තහවුරු වේ."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Open DhammaAtlas Portal",
+          "label_si": "DhammaAtlas ද්වාරය විවෘත කරන්න",
+          "url": "https://dhamma-atlas-nibbana.web.app/"
+        }
+      ]
+    },
+    {
+      "id": "polonnaruwa",
+      "region": "sri_lanka",
+      "names": {
+        "pi": "පුලත්ථිනගර",
+        "pi_latn": "Pulatthinagara (Polonnaruwa)",
+        "si": "පොළොන්නරුව (පුලත්ථිනගරය)",
+        "en": "Polonnaruwa (Pulatthinagara)"
+      },
+      "modern_locality": {
+        "en": "Polonnaruwa, North Central Province, Sri Lanka",
+        "si": "පොළොන්නරුව, උතුරු මැද පළාත, ශ්‍රී ලංකාව"
+      },
+      "coordinates": { "lat": 7.9403, "lon": 81.0188, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "not_in_early_canon",
+        "summary_en": "Not attested in the early Indian Nikāyas; pivotal medieval Theravāda scholarly center where Pāli sub-commentaries (ṭīkā) and monastic katikāvata reforms were consolidated.",
+        "summary_si": "මුල් ඉන්දීය නිකාය ග්‍රන්ථවල සඳහන් නොවේ; පාලි ටීකා සාහිත්‍යය සහ ශාසන ප්‍රතිසංස්කරණ කේන්ද්‍රගත වූ මධ්‍යකාලීන ථේරවාද ශාස්ත්‍රීය අගනුවරයි.",
+        "references": []
+      },
+      "traditional_chronicle": {
+        "summary_en": "Cūḷavaṃsa records the 12th-century CE unification of the three Sri Lankan Nikāyas under Mahākassapa of Dimbulāgala and King Parākramabāhu I, inaugurating Sāriputta Thera's great ṭīkā commentaries.",
+        "summary_si": "චූලවංශය අනුව 12 වැනි සියවසේ දිඹුලාගල මහාකාශ්‍යප හිමියන් සහ මහා පරාක්‍රමබාහු රජු විසින් ත්‍රිනිකාය සමඟි කිරීම සහ සාරිපුත්ත හිමියන්ගේ ටීකා රචනා මෙහි සිදු විය.",
+        "sources": ["Cūḷavaṃsa ch. 78", "Polonnaruwa Katikāvata"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "The Gal Vihāra (Uttarārāma) rock inscription directly preserves King Parākramabāhu I's 12th-century Saṅgha purification edict alongside Ālāhana Pariveṇa monastic ruins.",
+        "summary_si": "ගල් විහාර (උත්තරාරාම) ශිලා ලේඛනය පළමු පරාක්‍රමබාහු රජුගේ 12 වැනි සියවසේ සංඝ කතිකාවත සෘජුවම සුරැකිව තබා ඇති අතර ආලාහන පිරිවෙන් නටබුන් ද තහවුරු වී ඇත."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Explore Tipiṭaka Cosmos",
+          "label_si": "ත්‍රිපිටක කොස්මෝස් විවෘත කරන්න",
+          "url": "https://dhamma-atlas-tipitaka.web.app/"
+        }
+      ]
+    },
+    {
+      "id": "mahiyangana",
+      "region": "sri_lanka",
+      "names": {
+        "pi": "මහියඞ්ගණ",
+        "pi_latn": "Mahiyaṅgaṇa",
+        "si": "මහියංගණය",
+        "en": "Mahiyaṅgaṇa"
+      },
+      "modern_locality": {
+        "en": "Mahiyangana, Badulla District, Uva Province, Sri Lanka",
+        "si": "මහියංගණය, බදුල්ල දිස්ත්‍රික්කය, ඌව පළාත, ශ්‍රී ලංකාව"
+      },
+      "coordinates": { "lat": 7.3267, "lon": 80.9903, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "not_in_early_canon",
+        "summary_en": "Not attested in the early Indian Nikāyas; revered in the Sri Lankan chronicle tradition as the island's earliest stūpa site on the Mahaweli riverbank.",
+        "summary_si": "මුල් ඉන්දීය නිකාය ග්‍රන්ථවල සඳහන් නොවේ; මහවැලි ගංතීරයේ පිහිටි ශ්‍රී ලංකාවේ පළමු චෛත්‍ය ස්ථානය ලෙස වංශකථා සම්ප්‍රදායේ ගෞරවයට පාත්‍ර වේ.",
+        "references": []
+      },
+      "traditional_chronicle": {
+        "summary_en": "Mahāvaṃsa (ch. 1) records the tradition of the Buddha's first visit to Mahānāgavana beside the Mahaweli and the successive enlargements of the Mahiyaṅgaṇa stūpa by Uddhacūḷābhaya and Duṭṭhagāmaṇī.",
+        "summary_si": "මහාවංශයේ පළමු පරිච්ඡේදය බුදුරජාණන් වහන්සේගේ ප්‍රථම ලංකාගමනය සහ දුටුගැමුණු රජු ඇතුළු රජවරුන් විසින් චෛත්‍යය විශාල කිරීම වාර්තා කරයි.",
+        "sources": ["Dīpavaṃsa ch. 1", "Mahāvaṃsa ch. 1"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "Excavations of the stūpa relic chamber in 1951 uncovered historic brick construction phases and renowned medieval relic-chamber paintings (now preserved at the Anuradhapura Archaeological Museum).",
+        "summary_si": "1951 දී ස්තූපයේ ධාතු ගර්භ කැණීම්වලින් පැරණි ගඩොල් ඉදිකිරීම් ස්තර සහ ප්‍රකට මධ්‍යකාලීන ධාතුගර්භ බිතුසිතුවම් හමුවී ඇත."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Open DhammaAtlas Portal",
+          "label_si": "DhammaAtlas ද්වාරය විවෘත කරන්න",
+          "url": "https://dhamma-atlas-nibbana.web.app/"
+        }
+      ]
+    },
+    {
+      "id": "kalyani",
+      "region": "sri_lanka",
+      "names": {
+        "pi": "කල්‍යාණී",
+        "pi_latn": "Kalyāṇī (Kelaniya)",
+        "si": "කැලණිය (කල්‍යාණී)",
+        "en": "Kalyāṇī (Kelaniya)"
+      },
+      "modern_locality": {
+        "en": "Kelaniya, Gampaha District, Western Province, Sri Lanka",
+        "si": "කැලණිය, ගම්පහ දිස්ත්‍රික්කය, බස්නාහිර පළාත, ශ්‍රී ලංකාව"
+      },
+      "coordinates": { "lat": 6.9522, "lon": 79.9185, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "not_in_early_canon",
+        "summary_en": "Not attested in the early Indian Nikāyas; major sacred center in the Sri Lankan chronicles and later Theravāda ordination history (including the 15th-century Kalyāṇī upasampadā link with Pegu/Bago).",
+        "summary_si": "මුල් ඉන්දීය නිකාය ග්‍රන්ථවල සඳහන් නොවේ; ශ්‍රී ලංකා වංශකථාවල සහ 15 වැනි සියවසේ කල්‍යාණී උපසම්පදා සම්බන්ධතා ඉතිහාසයේ ප්‍රධාන කේන්ද්‍රයකි.",
+        "references": []
+      },
+      "traditional_chronicle": {
+        "summary_en": "Mahāvaṃsa (ch. 1) narrates the tradition of the Buddha's third visit to Kalyāṇī at the invitation of Maṇiakkhika, and later chronicles record its role as a regional kingdom and monastic center.",
+        "summary_si": "මහාවංශය මණිඅක්ඛික නා රජුගේ ආරාධනයෙන් සිදු වූ තෙවන ලංකාගමනය සහ කැලණි රාජධානියේ විහාර ඉතිහාසය විස්තර කරයි.",
+        "sources": ["Mahāvaṃsa ch. 1 & 22", "Kalyāṇī Inscriptions of Bago (1476 CE)"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "Archaeological excavations along the Kelani valley revealed early historic pottery, brick stūpa phases, and medieval stone inscriptions, confirming early historical habitation and longstanding pilgrimage.",
+        "summary_si": "කැලණි නිම්න කැණීම්වලින් මුල් ඓතිහාසික මැටි බඳුන්, ගඩොල් ස්තූප ස්තර සහ මධ්‍යකාලීන සෙල්ලිපි හමුවී පැරණි ජනාවාස හා වන්දනා කේන්ද්‍රය තහවුරු වී ඇත."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Open DhammaAtlas Portal",
+          "label_si": "DhammaAtlas ද්වාරය විවෘත කරන්න",
+          "url": "https://dhamma-atlas-nibbana.web.app/"
+        }
+      ]
+    },
+    {
+      "id": "tissamaharama",
+      "region": "sri_lanka",
+      "names": {
+        "pi": "තිස්සමහාරාම",
+        "pi_latn": "Tissamahārāma (Māgama / Rohaṇa)",
+        "si": "තිස්සමහාරාමය (මාගම / රුහුණ)",
+        "en": "Tissamahārāma (Rohaṇa)"
+      },
+      "modern_locality": {
+        "en": "Tissamaharama, Hambantota District, Southern Province, Sri Lanka",
+        "si": "තිස්සමහාරාමය, හම්බන්තොට දිස්ත්‍රික්කය, දකුණු පළාත, ශ්‍රී ලංකාව"
+      },
+      "coordinates": { "lat": 6.2794, "lon": 81.2878, "precision": "site_approximate" },
+      "canonical_attestation": {
+        "status": "not_in_early_canon",
+        "summary_en": "Not attested in the early Indian Nikāyas; prominent southern Sri Lankan monastic center in the Pāli commentaries and chronicles.",
+        "summary_si": "මුල් ඉන්දීය නිකාය ග්‍රන්ථවල සඳහන් නොවේ; පාලි අටුවා සහ වංශකථාවල දක්ෂිණ ලංකාවේ (රුහුණේ) ප්‍රධාන ආරාම කේන්ද්‍රයකි.",
+        "references": []
+      },
+      "traditional_chronicle": {
+        "summary_en": "Mahāvaṃsa and commentaries (such as Manorathapūraṇī) record Māgama/Tissamahārāma as the royal seat of Rohaṇa under King Kākavaṇṇatissa and a refuge preserving oral Tipiṭaka reciters during the 1st-century BCE famine.",
+        "summary_si": "මහාවංශය සහ මනෝරථපූරණී අටුවාව කාවන්තිස්ස රජුගේ රුහුණු අගනුවර ලෙසත්, බැමිණිටියා සාය සමයේ ත්‍රිපිටකධාරී භික්ෂූන් රැකගත් කේන්ද්‍රයක් ලෙසත් දක්වයි.",
+        "sources": ["Mahāvaṃsa ch. 22", "Manorathapūraṇī"]
+      },
+      "archaeological_horizon": {
+        "status": "archaeologically_attested",
+        "summary_en": "Sri Lankan–German excavations at Akurugoda (ancient Māgama) documented an urban citadel and international maritime trade horizon from the 4th century BCE alongside early Brāhmī inscriptions and monumental brick stūpas.",
+        "summary_si": "අකුරුගොඩ (පැරණි මාගම) ශ්‍රී ලංකා–ජර්මන් කැණීම්වලින් ක්‍රි.පූ. 4 සියවසේ සිට නාගරික ඇතුළුනුවර, බ්‍රාහ්මී සෙල්ලිපි සහ මහා ස්තූප තහවුරු වී ඇත."
+      },
+      "linked_explorers": [
+        {
+          "label_en": "Explore DhammaAtlas Portal",
+          "label_si": "DhammaAtlas ද්වාරය විවෘත කරන්න",
+          "url": "https://dhamma-atlas-nibbana.web.app/"
         }
       ]
     }

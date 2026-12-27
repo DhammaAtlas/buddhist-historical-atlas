@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "scope_note": "Historical synthesis of Theravāda Buddhist Councils and Pāli Tipiṭaka textual transmission milestones from Vinaya Cullavagga, Pāli commentaries, and Sri Lankan chronicles. Lines connect attested milestone centers conceptually and do not represent surveyed ancient roads.",
+  "routes": [
+    {
+      "id": "theravada_tipitaka_transmission",
+      "title_en": "Buddhist Councils & Tipiṭaka Transmission",
+      "title_si": "ධර්ම සංගායනා සහ ත්‍රිපිටක සම්ප්‍රේෂණය",
+      "disclaimer_en": "Synthesizes canonical Vinaya (Cullavagga XI–XII), Pāli commentaries, and Sri Lankan Vaṃsa accounts. Curved paths indicate conceptual lineage milestones, not surveyed ancient routes.",
+      "disclaimer_si": "විනය චුල්ලවග්ගය, පාලි අටුවා සහ ශ්‍රී ලංකා වංශකථා මූලාශ්‍ර සංකලනය කරයි. වක්‍ර රේඛා දක්වන්නේ ශාසනික පරම්පරා පියවර මිස පුරාණ මාර්ග සිතියම් නොවේ.",
+      "stops": [
+        {
+          "step": 1,
+          "place_id": "rajagaha",
+          "era_en": "Traditional: immediately after Parinibbāna",
+          "era_si": "සම්ප්‍රදාය: පරිනිර්වාණයෙන් පසු",
+          "title_en": "First Council (Paṭhamasaṅgīti)",
+          "title_si": "පළමු ධර්ම සංගායනාව",
+          "summary_en": "Recitation of Vinaya (Upāli) and Dhamma (Ānanda) under Mahākassapa at Sattapaṇṇi Cave.",
+          "summary_si": "මහාකාශ්‍යප හිමි ප්‍රධානත්වයෙන් සප්තපර්ණී ගුහාවේදී විනය හා ධර්මය සංගායනා කිරීම.",
+          "source": "Vinaya Cullavagga XI"
+        },
+        {
+          "step": 2,
+          "place_id": "vesali",
+          "era_en": "Traditional: c. 100 years after Parinibbāna",
+          "era_si": "සම්ප්‍රදාය: පරිනිර්වාණයෙන් වසර 100 කට පමණ පසු",
+          "title_en": "Second Council (Dutiyasaṅgīti)",
+          "title_si": "දෙවන ධර්ම සංගායනාව",
+          "summary_en": "Resolution of ten Vinaya discipline questions at Vālikārāma.",
+          "summary_si": "වාලුකාරාමයේදී දස වස්තු විනය විවාදය විසඳා ධර්ම විනය සංගායනා කිරීම.",
+          "source": "Vinaya Cullavagga XII"
+        },
+        {
+          "step": 3,
+          "place_id": "pataliputta",
+          "era_en": "Traditional: 3rd c. BCE (Aśoka)",
+          "era_si": "සම්ප්‍රදාය: ක්‍රි.පූ. 3 සියවස (අශෝක යුගය)",
+          "title_en": "Third Council (Tatiyasaṅgīti)",
+          "title_si": "තෙවන ධර්ම සංගායනාව",
+          "summary_en": "Purification of the Saṅgha under Moggaliputta-Tissa at Asokārāma and dispatch of nine regional missions.",
+          "summary_si": "මොග්ගලීපුත්ත තිස්ස හිමියන්ගේ ප්‍රධානත්වයෙන් අශෝකාරාමයේ සංගායනාව සහ නව දේශයකට ධර්ම දූතයන් පිටත් කිරීම.",
+          "source": "Samantapāsādikā · Mahāvaṃsa ch. 5 & 12"
+        },
+        {
+          "step": 4,
+          "place_id": "sanci",
+          "era_en": "Traditional: 3rd c. BCE",
+          "era_si": "සම්ප්‍රදාය: ක්‍රි.පූ. 3 සියවස",
+          "title_en": "Vedisagiri Pause",
+          "title_si": "වේදිසගිරි නැවතුම",
+          "summary_en": "Chronicle station of Mahinda Thera prior to the mission to Tambapaṇṇi (Sri Lanka).",
+          "summary_si": "මිහිඳු හිමියන් ශ්‍රී ලංකාවට වැඩම කිරීමට පෙර වේදිසගිරි විහාරයේ වැඩසිටීම.",
+          "source": "Mahāvaṃsa ch. 13"
+        },
+        {
+          "step": 5,
+          "place_id": "mihintale",
+          "era_en": "Traditional: 3rd c. BCE (Devānampiyatissa)",
+          "era_si": "සම්ප්‍රදාය: ක්‍රි.පූ. 3 සියවස",
+          "title_en": "Arrival at Missakapabbata",
+          "title_si": "මිහින්තලාවට වැඩම කිරීම",
+          "summary_en": "Establishment of the Theravāda oral lineage in Sri Lanka at Cetiyapabbata and Mahāvihāra (Anurādhapura).",
+          "summary_si": "මිහින්තලාව සහ අනුරාධපුර මහාවිහාරය කේන්ද්‍ර කරගනිමින් ථේරවාද මුඛ පරම්පරාව පිහිටුවීම.",
+          "source": "Dīpavaṃsa · Mahāvaṃsa ch. 14–15"
+        },
+        {
+          "step": 6,
+          "place_id": "aluvihara",
+          "era_en": "Traditional: 1st c. BCE (Vaṭṭagāmaṇī Abhaya)",
+          "era_si": "සම්ප්‍රදාය: ක්‍රි.පූ. 1 සියවස (වළගම්බා යුගය)",
+          "title_en": "Writing Down of the Tipiṭaka",
+          "title_si": "ත්‍රිපිටකය ග්‍රන්ථාරූඪ කිරීම",
+          "summary_en": "Committing the Pāli Tipiṭaka and commentaries to palm-leaf manuscripts (traditionally localized at Aluvihāra).",
+          "summary_si": "පාලි ත්‍රිපිටකය සහ අටුවා පුස්කොළ පොත්වල ග්‍රන්ථාරූඪ කිරීම (සම්ප්‍රදායිකව මාතලේ අලුවිහාරය).",
+          "source": "Mahāvaṃsa 33.100–101"
+        },
+        {
+          "step": 7,
+          "place_id": "polonnaruwa",
+          "era_en": "Historical: 12th c. CE (Parākramabāhu I)",
+          "era_si": "ඓතිහාසික: ක්‍රි.ව. 12 සියවස (පළමු පරාක්‍රමබාහු)",
+          "title_en": "Saṅgha Unification & Ṭīkā Synthesis",
+          "title_si": "ශාසන සමඟිය සහ ටීකා සංග්‍රහය",
+          "summary_en": "Unification of the Sri Lankan Nikāyas (Gal Vihāra inscription) and compilation of standard Pāli sub-commentaries.",
+          "summary_si": "ගල් විහාර කතිකාවත මගින් සංඝ සමඟිය ඇති කිරීම සහ ප්‍රමිතිගත පාලි ටීකා සම්පාදනය.",
+          "source": "Gal Vihāra Rock Inscription · Cūḷavaṃsa ch. 78"
+        }
+      ]
+    }
+  ]
+}
