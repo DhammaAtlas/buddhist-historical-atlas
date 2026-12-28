@@ -747,12 +747,16 @@
     places = placesDoc.places || [];
     primaryRoute = routesDoc?.routes?.[0] || null;
 
+    const hasExplicitPlace = urlParams.has("place");
     const match = places.find((p) => p.id === selectedId);
-    if (match && region !== "all" && match.region !== region) {
+    if (hasExplicitPlace && match && region !== "all" && match.region !== region) {
       region = match.region;
       document.querySelectorAll("[data-region]").forEach((b) =>
         b.setAttribute("aria-pressed", String(b.dataset.region === region))
       );
+    } else if (!hasExplicitPlace && region !== "all") {
+      const firstInRegion = places.find((p) => p.region === region);
+      if (firstInRegion) selectedId = firstInRegion.id;
     }
     renderAll();
 
