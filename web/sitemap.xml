@@ -6,6 +6,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://dhamma-atlas-historical.web.app/?region=majjhimadesa</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dhamma-atlas-historical.web.app/?region=sri_lanka</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dhamma-atlas-historical.web.app/?region=southeast_asia</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://dhamma-atlas-historical.web.app/?layer=councils</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
