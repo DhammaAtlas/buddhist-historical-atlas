@@ -5,10 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Buddhist Historical Atlas · DhammaAtlas</title>
   <meta name="description" content="Evidence-tiered historical and geographic atlas of 30 classical South and Southeast Asian Theravāda Buddhist sites across Majjhimadesa, Gandhāra, Ancient Sri Lanka, and Southeast Asia, with a 9-stop Buddhist Councils and Tipiṭaka transmission overlay.">
-  <meta name="theme-color" content="#0a0f1e">
+  <meta name="theme-color" content="#0b0a08">
   <link rel="canonical" href="https://dhamma-atlas-historical.web.app/">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Noto+Sans+Sinhala:wght@400;500;600&display=swap" rel="stylesheet">
   <meta property="og:title" content="Buddhist Historical Atlas · DhammaAtlas">
   <meta property="og:description" content="24 evidence-tiered South Asian Buddhist sites separating canonical attestation, chronicle tradition, and archaeological status.">
   <meta property="og:type" content="website">
@@ -65,10 +68,13 @@
 
     <div class="atlas-grid">
       <section class="map-panel" aria-label="Interactive geographic map">
-        <svg id="atlas-svg" viewBox="0 0 600 620" role="img" aria-label="Map of classical Buddhist sites in South Asia"></svg>
+        <div class="map-stage">
+          <svg id="atlas-svg" viewBox="0 0 640 560" role="img" aria-label="Map of classical Buddhist sites in South and Southeast Asia"></svg>
+          <div id="map-tooltip" class="map-tooltip" hidden></div>
+        </div>
         <div id="route-panel" class="route-panel" hidden></div>
         <p class="map-footnote" data-i18n="mapFootnote">
-          Coordinates mark approximate modern reference sites, not ancient political boundaries. Select any marker or site in the list to compare evidence layers.
+          Coordinates mark approximate modern reference sites, not ancient political boundaries. Click any region filter to zoom in, or hover/select any marker to inspect evidence layers.
         </p>
       </section>
 
@@ -78,7 +84,10 @@
     </div>
 
     <section class="gazetteer-section" aria-labelledby="gaz-heading">
-      <h2 id="gaz-heading" data-i18n="gazHeading">Accessible Historical Gazetteer</h2>
+      <div class="gaz-head">
+        <h2 id="gaz-heading" data-i18n="gazHeading">Accessible Historical Gazetteer</h2>
+        <input id="gaz-search" class="gaz-search" type="search" placeholder="Filter sites by name or locality…" aria-label="Filter historical sites">
+      </div>
       <div id="gazetteer-list" class="gazetteer-grid"></div>
     </section>
   </main>

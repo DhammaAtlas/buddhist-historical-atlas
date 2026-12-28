@@ -5,7 +5,7 @@
       title: "Buddhist Historical Atlas",
       subtitle: "DhammaAtlas v0.3 · 30 Evidence-Tiered Sites",
       themeDay: "Parchment",
-      themeNight: "Celestial",
+      themeNight: "Obsidian",
       portalLink: "DhammaAtlas ↗",
       verifyLink: "Verify a Quote ↗",
       regAll: "All Regions",
@@ -18,8 +18,9 @@
       legTrad: "Traditional identification",
       legDebated: "Debated localization",
       mapFootnote:
-        "Coordinates mark approximate modern reference sites, not ancient political boundaries. Select any marker or site in the list to compare evidence layers.",
+        "Coordinates mark approximate modern reference sites, not ancient political boundaries. Use region filters to zoom into Majjhimadesa, Sri Lanka, or Southeast Asia; hover or select any marker to inspect evidence layers.",
       gazHeading: "Accessible Historical Gazetteer",
+      gazPlaceholder: "Filter sites by name, Pāli, or locality…",
       footer:
         "Early canonical attestations, commentarial/chronicle traditions, and archaeological status are kept strictly separated.",
       canonHeading: "1. Early Canonical Attestation",
@@ -55,8 +56,9 @@
       legTrad: "සම්ප්‍රදායික හඳුනාගැනීම",
       legDebated: "විවාදාත්මක ස්ථානගත කිරීම",
       mapFootnote:
-        "ඛණ්ඩාංක දක්වන්නේ නූතන ආසන්න යොමු ස්ථාන පමණි; පැරණි දේශසීමා නොවේ. සාක්ෂි ස්තර සැසඳීමට සිතියමෙන් හෝ ලැයිස්තුවෙන් ස්ථානයක් තෝරන්න.",
+        "ඛණ්ඩාංක දක්වන්නේ නූතන ආසන්න යොමු ස්ථාන පමණි; පැරණි දේශසීමා නොවේ. කලාප පෙරහන් මගින් සිතියම විශාල කර බැලිය හැකිය.",
       gazHeading: "ප්‍රවේශ්‍ය ඓතිහාසික ස්ථාන නාමාවලිය",
+      gazPlaceholder: "ස්ථානයේ නම හෝ ප්‍රදේශය අනුව පෙරහන් කරන්න…",
       footer:
         "මුල් පිටක සාක්ෂි, අටුවා/වංශකථා සම්ප්‍රදාය සහ පුරාවිද්‍යාත්මක තත්ත්වය වෙන් වෙන්ව දක්වා ඇත.",
       canonHeading: "1. මුල් පිටක සාක්ෂි",
@@ -76,64 +78,64 @@
     },
   };
 
+  const SVG_W = 640;
+  const SVG_H = 560;
+  const PAD_X = 36;
+  const PAD_Y = 30;
+
   const BOUNDS = {
-    all: { lonMin: 69.5, lonMax: 102.5, latMin: 5.2, latMax: 35.6 },
-    majjhimadesa: { lonMin: 76.5, lonMax: 87.2, latMin: 22.5, latMax: 29.0 },
-    sri_lanka: { lonMin: 79.0, lonMax: 82.4, latMin: 5.7, latMax: 10.1 },
-    southeast_asia: { lonMin: 92.5, lonMax: 102.8, latMin: 12.0, latMax: 24.5 },
-    gandhara_northwest: { lonMin: 69.5, lonMax: 77.5, latMin: 29.5, latMax: 36.2 },
+    all: { lonMin: 68.5, lonMax: 103.5, latMin: 4.8, latMax: 36.2 },
+    majjhimadesa: { lonMin: 76.2, lonMax: 87.6, latMin: 22.6, latMax: 28.8 },
+    sri_lanka: { lonMin: 78.9, lonMax: 82.6, latMin: 5.7, latMax: 10.1 },
+    southeast_asia: { lonMin: 92.2, lonMax: 103.0, latMin: 12.2, latMax: 24.4 },
+    gandhara_northwest: { lonMin: 69.2, lonMax: 77.5, latMin: 29.8, latMax: 36.2 },
   };
 
-  // Stylized geographic reference coastlines (orientation only, not political borders).
+  // Refined cartographic reference coastlines (orientation only, not political borders).
   const LAND_POLYGONS = [
     [
-      [69.8, 35.3], [76.5, 35.3], [81.0, 30.8], [88.8, 29.8], [97.5, 28.2],
-      [102.2, 22.5], [102.2, 13.0], [100.5, 13.4], [99.8, 10.5], [98.4, 10.2],
-      [97.4, 15.8], [95.0, 16.0], [93.2, 19.5], [91.5, 22.2], [88.8, 21.8],
-      [86.8, 20.5], [84.9, 19.2], [82.5, 16.5], [80.3, 13.0], [79.8, 10.3],
-      [77.5, 8.1], [76.2, 10.0], [74.8, 14.5], [72.8, 19.8], [71.0, 22.8],
-      [69.8, 25.0],
+      [68.0, 36.5], [75.0, 36.5], [78.8, 34.0], [81.2, 30.6], [85.0, 28.5], [88.5, 27.9],
+      [92.5, 28.1], [96.5, 28.6], [98.8, 25.0], [102.0, 22.8], [104.5, 20.5], [104.5, 11.5],
+      [101.8, 12.5], [100.6, 13.5], [100.0, 12.8], [99.6, 10.4], [98.6, 9.8], [98.3, 12.2],
+      [97.8, 15.6], [96.5, 16.5], [95.0, 15.9], [94.3, 17.5], [93.4, 19.8], [92.2, 21.4],
+      [90.8, 22.3], [88.9, 21.6], [87.1, 21.3], [85.9, 19.8], [84.3, 18.4], [82.3, 16.7],
+      [80.4, 15.4], [80.2, 13.0], [79.8, 10.3], [78.9, 9.2], [77.5, 8.08], [76.5, 9.3],
+      [75.4, 11.8], [74.4, 14.8], [73.2, 17.8], [72.7, 20.4], [72.1, 21.6], [70.2, 21.0],
+      [68.8, 22.8], [68.2, 24.8], [68.0, 36.5],
     ],
     [
-      [80.0, 9.8], [81.2, 8.8], [81.85, 7.2], [81.2, 6.1], [80.2, 5.95],
-      [79.8, 6.9], [79.85, 8.3], [79.95, 9.3],
+      [80.02, 9.82], [80.6, 9.45], [81.25, 8.65], [81.82, 7.45], [81.72, 6.8],
+      [81.15, 6.12], [80.52, 5.92], [80.05, 6.12], [79.84, 6.9], [79.78, 7.95],
+      [79.88, 8.92], [80.02, 9.82],
     ],
   ];
 
-  // Per-site text nudges [dx, dy, anchor] to keep closely spaced markers legible.
-  const LABEL_OFFSETS = {
-    uruvela: [10, 11, "start"],
-    gayasisa: [10, -7, "start"],
-    isipatana: [10, -7, "start"],
-    baranasi: [-10, 10, "end"],
-    lumbini: [10, 10, "start"],
-    kapilavatthu: [-10, -7, "end"],
-    anuradhapura: [-10, 4, "end"],
-    mihintale: [10, 4, "start"],
-    aluvihara: [-10, 4, "end"],
-    dambulla: [-10, -4, "end"],
-    polonnaruwa: [10, 3, "start"],
-    mahiyangana: [10, 5, "start"],
-    kalyani: [-10, 5, "end"],
-    tissamaharama: [10, 5, "start"],
-    saketa: [-10, 10, "end"],
-    pataliputta: [-10, -4, "end"],
-    rajagaha: [10, 7, "start"],
-    vesali: [10, -4, "start"],
-    mithila: [10, 3, "start"],
-    kosambi: [-10, 4, "end"],
-    bagan: [-10, 6, "end"],
-    mandalay: [10, -5, "start"],
-    yangon: [-10, 6, "end"],
-    chiang_mai: [10, -4, "start"],
-    sukhothai: [10, 4, "start"],
-    ayutthaya: [-10, 10, "end"],
-  };
+  // Subtle sacred river paths (Ganges/Yamunā & Irrawaddy & Mahaweli).
+  const RIVERS = [
+    [[78.2, 30.0], [80.3, 26.5], [81.8, 25.4], [83.0, 25.3], [85.1, 25.6], [87.8, 25.0], [89.0, 22.0]],
+    [[77.2, 28.6], [78.0, 27.2], [79.8, 26.0], [81.4, 25.35], [81.8, 25.4]],
+    [[96.2, 25.0], [96.0, 22.0], [94.9, 21.1], [95.2, 18.5], [95.5, 16.4]],
+    [[80.65, 7.0], [80.75, 7.3], [81.0, 7.35], [81.1, 8.15], [81.22, 8.52]],
+  ];
+
+  // Anchor labels shown cleanly in zoomed-out All Regions view (others appear on hover/select or regional zoom).
+  const OVERVIEW_ANCHORS = new Set([
+    "takkasila",
+    "savatthi",
+    "rajagaha",
+    "sanci",
+    "anuradhapura",
+    "mandalay",
+    "yangon",
+    "ayutthaya",
+  ]);
 
   const SVG_NS = "http://www.w3.org/2000/svg";
   const svg = document.getElementById("atlas-svg");
+  const tooltipEl = document.getElementById("map-tooltip");
   const detailEl = document.getElementById("site-detail");
   const listEl = document.getElementById("gazetteer-list");
+  const gazSearchEl = document.getElementById("gaz-search");
   const routePanelEl = document.getElementById("route-panel");
   const councilsBtn = document.getElementById("councils-toggle");
   const themeBtn = document.getElementById("theme-toggle");
@@ -148,11 +150,12 @@
   let lang = urlParams.get("lang") === "si" ? "si" : "en";
   let showCouncils = urlParams.get("layer") === "councils";
   let theme = "dark";
+  let gazFilter = "";
 
   function project(lat, lon) {
     const b = BOUNDS[region];
-    const x = 34 + ((lon - b.lonMin) / (b.lonMax - b.lonMin)) * 532;
-    const y = 30 + ((b.latMax - lat) / (b.latMax - b.latMin)) * 560;
+    const x = PAD_X + ((lon - b.lonMin) / (b.lonMax - b.lonMin)) * (SVG_W - PAD_X * 2);
+    const y = PAD_Y + ((b.latMax - lat) / (b.latMax - b.latMin)) * (SVG_H - PAD_Y * 2);
     return [x, y];
   }
 
@@ -186,21 +189,103 @@
     } catch (_) {}
   }
 
+  function boxesOverlap(a, b) {
+    return !(a.x2 < b.x1 || a.x1 > b.x2 || a.y2 < b.y1 || a.y1 > b.y2);
+  }
+
+  // Deterministic collision-free label layout with subtle leader ticks when nudged.
+  function placeLabelsNoOverlap(items) {
+    const occupied = items.map((it) => ({
+      x1: it.x - 8,
+      y1: it.y - 8,
+      x2: it.x + 8,
+      y2: it.y + 8,
+    }));
+    const placed = [];
+
+    // Selected site placed first so it always gets the cleanest position.
+    const sorted = [...items].sort((a, b) => Number(b.selected) - Number(a.selected));
+
+    const offsets = [
+      [11, 3, "start"],
+      [-11, 3, "end"],
+      [0, -13, "middle"],
+      [0, 18, "middle"],
+      [14, -12, "start"],
+      [-14, -12, "end"],
+      [14, 15, "start"],
+      [-14, 15, "end"],
+      [22, -20, "start"],
+      [-22, -20, "end"],
+      [22, 22, "start"],
+      [-22, 22, "end"],
+      [0, -26, "middle"],
+      [0, 29, "middle"],
+      [32, 3, "start"],
+      [-32, 3, "end"],
+    ];
+
+    for (const item of sorted) {
+      const w = Math.max(40, item.text.length * 6.4 + 8);
+      const h = 14;
+      let chosen = null;
+
+      for (const [dx, dy, anchor] of offsets) {
+        const tx = item.x + dx;
+        const ty = item.y + dy;
+        const x1 = anchor === "start" ? tx : anchor === "end" ? tx - w : tx - w / 2;
+        const x2 = x1 + w;
+        const y1 = ty - h + 3;
+        const y2 = ty + 3;
+        if (x1 < 6 || x2 > SVG_W - 6 || y1 < 6 || y2 > SVG_H - 6) continue;
+        const box = { x1, y1, x2, y2 };
+        if (!occupied.some((o) => boxesOverlap(box, o))) {
+          occupied.push(box);
+          chosen = { ...item, tx, ty, anchor, dist: Math.hypot(dx, dy) };
+          break;
+        }
+      }
+
+      if (chosen) placed.push(chosen);
+    }
+    return placed;
+  }
+
+  function showTooltip(place, svgX, svgY) {
+    if (!tooltipEl) return;
+    const dict = I18N[lang];
+    const si = lang === "si";
+    tooltipEl.innerHTML = `<strong>${si ? place.names.si : place.names.en}</strong><span>${place.names.pi} · ${dict.statusMap[place.archaeological_horizon.status]}</span>`;
+    tooltipEl.hidden = false;
+    const pctX = (svgX / SVG_W) * 100;
+    const pctY = (svgY / SVG_H) * 100;
+    tooltipEl.style.left = pctX > 65 ? "auto" : `calc(${pctX.toFixed(1)}% + 12px)`;
+    tooltipEl.style.right = pctX > 65 ? `calc(${(100 - pctX).toFixed(1)}% + 12px)` : "auto";
+    tooltipEl.style.top = `calc(${Math.max(4, pctY - 6).toFixed(1)}%)`;
+  }
+
+  function hideTooltip() {
+    if (tooltipEl) tooltipEl.hidden = true;
+  }
+
   function renderMap() {
     svg.innerHTML = "";
+
+    // Subtle graticule lines
     const gridG = document.createElementNS(SVG_NS, "g");
-    for (let i = 1; i <= 5; i++) {
+    for (let i = 1; i <= 4; i++) {
       const h = document.createElementNS(SVG_NS, "line");
       h.setAttribute("x1", "0");
-      h.setAttribute("x2", "600");
-      h.setAttribute("y1", String(i * 105));
-      h.setAttribute("y2", String(i * 105));
+      h.setAttribute("x2", String(SVG_W));
+      h.setAttribute("y1", String((SVG_H / 5) * i));
+      h.setAttribute("y2", String((SVG_H / 5) * i));
       h.setAttribute("stroke", "var(--line)");
-      h.setAttribute("stroke-opacity", "0.22");
+      h.setAttribute("stroke-opacity", "0.35");
       gridG.appendChild(h);
     }
     svg.appendChild(gridG);
 
+    // Landmasses
     for (const poly of LAND_POLYGONS) {
       const pEl = document.createElementNS(SVG_NS, "polygon");
       pEl.setAttribute(
@@ -208,15 +293,40 @@
         poly.map(([lon, lat]) => project(lat, lon).map((n) => n.toFixed(1)).join(",")).join(" ")
       );
       pEl.setAttribute("fill", "var(--land)");
-      pEl.setAttribute("stroke", "var(--line)");
-      pEl.setAttribute("stroke-width", "1.2");
+      pEl.setAttribute("stroke", "var(--land-stroke)");
+      pEl.setAttribute("stroke-width", "1.1");
+      pEl.setAttribute("stroke-linejoin", "round");
       svg.appendChild(pEl);
+    }
+
+    // Rivers
+    for (const river of RIVERS) {
+      const pl = document.createElementNS(SVG_NS, "polyline");
+      pl.setAttribute("class", "map-river");
+      pl.setAttribute(
+        "points",
+        river.map(([lon, lat]) => project(lat, lon).map((n) => n.toFixed(1)).join(",")).join(" ")
+      );
+      svg.appendChild(pl);
+    }
+
+    // Subtle ocean watermark in All Regions view
+    if (region === "all") {
+      const [bx, by] = project(13.5, 88.2);
+      const wm = document.createElementNS(SVG_NS, "text");
+      wm.setAttribute("class", "map-region-watermark");
+      wm.setAttribute("x", bx.toFixed(1));
+      wm.setAttribute("y", by.toFixed(1));
+      wm.setAttribute("text-anchor", "middle");
+      wm.textContent = "BAY OF BENGAL";
+      svg.appendChild(wm);
     }
 
     const visible = filteredPlaces();
     const visibleMap = new Map(visible.map((p) => [p.id, p]));
     const stopByPlaceId = new Map();
 
+    // Councils & Transmission dashed arcs
     if (showCouncils && primaryRoute?.stops?.length) {
       const visibleStops = [];
       for (const stop of primaryRoute.stops) {
@@ -234,7 +344,7 @@
         const dx = x2 - x1;
         const dy = y2 - y1;
         const len = Math.hypot(dx, dy) || 1;
-        const curve = Math.min(38, len * 0.22);
+        const curve = Math.min(34, len * 0.2);
         const cx = mx - (dy / len) * curve;
         const cy = my + (dx / len) * curve;
         const path = document.createElementNS(SVG_NS, "path");
@@ -248,8 +358,9 @@
       svg.appendChild(routeG);
     }
 
-    const hideDenseLabelsOnAll = region === "all";
-    const compactSkip = new Set(["gayasisa", "dambulla", "mahiyangana", "kalyani"]);
+    // Markers & label candidates
+    const labelCandidates = [];
+    const nodesG = document.createElementNS(SVG_NS, "g");
 
     for (const place of visible) {
       const [x, y] = project(place.coordinates.lat, place.coordinates.lon);
@@ -261,13 +372,22 @@
       g.setAttribute("aria-pressed", String(isSelected));
       g.setAttribute("aria-label", lang === "si" ? place.names.si : place.names.en);
 
+      if (isSelected) {
+        const ring = document.createElementNS(SVG_NS, "circle");
+        ring.setAttribute("class", "node-ring");
+        ring.setAttribute("cx", x.toFixed(1));
+        ring.setAttribute("cy", y.toFixed(1));
+        ring.setAttribute("r", "11.5");
+        g.appendChild(ring);
+      }
+
       const c = document.createElementNS(SVG_NS, "circle");
       c.setAttribute("cx", x.toFixed(1));
       c.setAttribute("cy", y.toFixed(1));
-      c.setAttribute("r", isSelected ? "8.5" : "5.8");
+      c.setAttribute("r", isSelected ? "7.2" : region === "all" ? "4.6" : "6");
       c.setAttribute("fill", statusColorVar(place.archaeological_horizon.status));
-      c.setAttribute("stroke", "var(--deep)");
-      c.setAttribute("stroke-width", "1.5");
+      c.setAttribute("stroke", "var(--obsidian)");
+      c.setAttribute("stroke-width", "1.4");
       g.appendChild(c);
 
       if (showCouncils && stopByPlaceId.has(place.id)) {
@@ -276,7 +396,7 @@
         bc.setAttribute("class", "route-badge-circle");
         bc.setAttribute("cx", (x - 8).toFixed(1));
         bc.setAttribute("cy", (y - 8).toFixed(1));
-        bc.setAttribute("r", "6.5");
+        bc.setAttribute("r", "6.2");
         g.appendChild(bc);
 
         const bt = document.createElementNS(SVG_NS, "text");
@@ -287,14 +407,15 @@
         g.appendChild(bt);
       }
 
-      if (!hideDenseLabelsOnAll || isSelected || !compactSkip.has(place.id)) {
-        const [dx, dy, anchor] = LABEL_OFFSETS[place.id] || [10, 4, "start"];
-        const label = document.createElementNS(SVG_NS, "text");
-        label.setAttribute("x", (x + dx).toFixed(1));
-        label.setAttribute("y", (y + dy).toFixed(1));
-        label.setAttribute("text-anchor", anchor);
-        label.textContent = lang === "si" ? place.names.pi : place.names.pi_latn.split(" ")[0];
-        g.appendChild(label);
+      const shouldLabel = region !== "all" || isSelected || OVERVIEW_ANCHORS.has(place.id);
+      if (shouldLabel) {
+        labelCandidates.push({
+          id: place.id,
+          x,
+          y,
+          selected: isSelected,
+          text: lang === "si" ? place.names.pi.split(" ")[0] : place.names.pi_latn.split(" ")[0],
+        });
       }
 
       const pick = () => {
@@ -303,14 +424,42 @@
         renderAll();
       };
       g.addEventListener("click", pick);
+      g.addEventListener("mouseenter", () => showTooltip(place, x, y));
+      g.addEventListener("mouseleave", hideTooltip);
+      g.addEventListener("focus", () => showTooltip(place, x, y));
+      g.addEventListener("blur", hideTooltip);
       g.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") {
           e.preventDefault();
           pick();
         }
       });
-      svg.appendChild(g);
+      nodesG.appendChild(g);
     }
+    svg.appendChild(nodesG);
+
+    // Collision-free labels layer rendered above all markers
+    const labelsG = document.createElementNS(SVG_NS, "g");
+    const placedLabels = placeLabelsNoOverlap(labelCandidates);
+    for (const lb of placedLabels) {
+      if (lb.dist > 18) {
+        const tick = document.createElementNS(SVG_NS, "line");
+        tick.setAttribute("class", "map-leader");
+        tick.setAttribute("x1", lb.x.toFixed(1));
+        tick.setAttribute("y1", lb.y.toFixed(1));
+        tick.setAttribute("x2", lb.tx.toFixed(1));
+        tick.setAttribute("y2", (lb.ty - 3).toFixed(1));
+        labelsG.appendChild(tick);
+      }
+      const t = document.createElementNS(SVG_NS, "text");
+      t.setAttribute("class", lb.selected ? "map-label map-label-selected" : "map-label");
+      t.setAttribute("x", lb.tx.toFixed(1));
+      t.setAttribute("y", lb.ty.toFixed(1));
+      t.setAttribute("text-anchor", lb.anchor);
+      t.textContent = lb.text;
+      labelsG.appendChild(t);
+    }
+    svg.appendChild(labelsG);
   }
 
   function renderRoutePanel() {
@@ -334,7 +483,7 @@
       btn.type = "button";
       btn.className = "route-step-btn";
       btn.setAttribute("aria-current", String(stop.place_id === selectedId));
-      const shortName = place ? (si ? place.names.pi : place.names.pi_latn.split(" ")[0]) : stop.place_id;
+      const shortName = place ? (si ? place.names.pi.split(" ")[0] : place.names.pi_latn.split(" ")[0]) : stop.place_id;
       btn.innerHTML = `<span class="step-num">${stop.step}</span><span>${shortName}</span>`;
       btn.title = si ? stop.title_si : stop.title_en;
       btn.addEventListener("click", () => {
@@ -436,16 +585,19 @@
         try {
           await navigator.clipboard.writeText(urn);
           copyBtn.textContent = dict.copiedUrn;
-          setTimeout(() => {
-            copyBtn.textContent = dict.copyUrn;
-          }, 1400);
+          setTimeout(() => { copyBtn.textContent = dict.copyUrn; }, 1400);
         } catch (_) {}
       });
     }
   }
 
   function renderList() {
-    const visible = filteredPlaces();
+    const q = gazFilter.trim().toLowerCase();
+    const visible = filteredPlaces().filter((p) => {
+      if (!q) return true;
+      const hay = `${p.id} ${p.names.en} ${p.names.si} ${p.names.pi} ${p.names.pi_latn} ${p.modern_locality.en}`.toLowerCase();
+      return hay.includes(q);
+    });
     const dict = I18N[lang];
     const si = lang === "si";
     listEl.innerHTML = "";
@@ -493,6 +645,7 @@
         el.textContent = dict[key];
       }
     });
+    if (gazSearchEl) gazSearchEl.placeholder = dict.gazPlaceholder;
     const themeLabel = themeBtn.querySelector("[data-i18n]");
     if (themeLabel) {
       const tk = theme === "light" ? "themeNight" : "themeDay";
@@ -555,6 +708,13 @@
     themeIcon.textContent = theme === "light" ? "☾" : "☀";
     applyI18n();
   });
+
+  if (gazSearchEl) {
+    gazSearchEl.addEventListener("input", () => {
+      gazFilter = gazSearchEl.value;
+      renderList();
+    });
+  }
 
   async function loadJsonFallback(urls) {
     for (const url of urls) {

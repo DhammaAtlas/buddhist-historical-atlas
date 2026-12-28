@@ -1,4 +1,4 @@
-const CACHE_NAME = "dhammaatlas-historical-v3";
+const CACHE_NAME = "dhammaatlas-historical-v4";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
