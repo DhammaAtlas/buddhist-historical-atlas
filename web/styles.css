@@ -124,3 +124,23 @@ button[aria-pressed="true"] { background: var(--accent-bg); color: var(--accent-
 @media (max-width: 900px) {
   .atlas-grid { grid-template-columns: 1fr; }
 }
+
+@media print {
+  :root,
+  :root[data-theme="dark"],
+  :root[data-theme="light"] {
+    --deep: #ffffff;
+    --ground: #ffffff;
+    --panel: #ffffff;
+    --ink: #111111;
+    --muted: #333333;
+    --gold: #4a3108;
+    --line: #bbbbbb;
+    --land: #eeeeee;
+    --water: #ffffff;
+  }
+  body { background: #fff !important; color: #111 !important; font-size: 10.5pt; }
+  .controls, .toolbar, .gazetteer-section, .copy-urn-btn, .eco-footer-nav { display: none !important; }
+  .atlas-grid { grid-template-columns: 1fr; }
+  .map-panel, .detail-card { border-color: #999 !important; break-inside: avoid; }
+}
