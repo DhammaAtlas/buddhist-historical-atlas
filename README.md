@@ -2,11 +2,11 @@
 
 > **Status:** Active v0.3 (Public, Offline-Ready PWA) · 30 evidence-tiered South & Southeast Asian Theravāda sites + 9-stop Buddhist Councils & Tipiṭaka Transmission overlay
 
-- **Live Atlas (Firebase Hosting):** https://dhamma-atlas-historical.web.app/
-- **Live Atlas (GitHub Pages):** https://dhammaatlas.github.io/buddhist-historical-atlas/
-- **Deep-link examples:** [`?place=uruvela`](https://dhamma-atlas-historical.web.app/?place=uruvela) · [`?place=kapilavatthu`](https://dhamma-atlas-historical.web.app/?place=kapilavatthu) · [`?layer=councils`](https://dhamma-atlas-historical.web.app/?layer=councils) · [`?place=anuradhapura&lang=si`](https://dhamma-atlas-historical.web.app/?place=anuradhapura&lang=si)
+- **Live Atlas:** https://history.lankaatlas.org/
+- **Deep-link examples:** [`?place=uruvela`](https://history.lankaatlas.org/?place=uruvela) · [`?place=kapilavatthu`](https://history.lankaatlas.org/?place=kapilavatthu) · [`?layer=councils`](https://history.lankaatlas.org/?layer=councils) · [`?place=anuradhapura&lang=si`](https://history.lankaatlas.org/?place=anuradhapura&lang=si)
+- **Ecosystem Portals:** [LankaAtlas Main Portal](https://lankaatlas.org/) · [DhammaAtlas Portal](https://dhamma.lankaatlas.org/) · [Public MCP Endpoint](https://mcp.lankaatlas.org/api/mcp)
 
-An evidence-first historical and geographic atlas mapping classical Buddhist places across **Majjhimadesa**, **Gandhāra & Northwest**, and **Ancient Sri Lanka**, keeping early canonical attestations, commentarial/chronicle traditions, and archaeological status visibly separated.
+An evidence-first historical and geographic atlas mapping classical Buddhist places across **Majjhimadesa**, **Gandhāra & Northwest**, **Ancient Sri Lanka**, and **Southeast Asia**, keeping early canonical attestations, commentarial/chronicle traditions, and archaeological status visibly separated.
 
 ## Gazetteer Coverage (v0.3 · 30 Sites)
 
@@ -25,15 +25,21 @@ Toggleable 9-step Theravāda textual transmission overlay (`?layer=councils`):
 ## Three-Layer Evidence Standard
 
 Every record in [`data/places.json`](data/places.json) validates against [`schema/gazetteer.schema.json`](schema/gazetteer.schema.json) and separates:
-1. **`canonical_attestation`** — `attested_in_canon` vs. `not_in_early_canon`, with verified links to Tipiṭaka Cosmos and Jātaka Cosmos where indexed.
+1. **`canonical_attestation`** — `attested_in_canon` vs. `not_in_early_canon`, with verified links to [Tipiṭaka Cosmos](https://tipitaka.lankaatlas.org/) and [Jātaka Cosmos](https://jataka.lankaatlas.org/) where indexed.
 2. **`traditional_chronicle`** — commentarial and Vaṃsa sources (Aṭṭhakathā, Dīpavaṃsa, Mahāvaṃsa, Cūḷavaṃsa).
 3. **`archaeological_horizon`** — `archaeologically_attested`, `traditional_identification`, or `debated`, paired with explicit coordinate precision notes (`site_approximate` / `district_approximate`).
+
+## Machine-Readable & AI Access
+
+- **Subdomain Discovery:** [`https://history.lankaatlas.org/llms.txt`](https://history.lankaatlas.org/llms.txt) · [`https://history.lankaatlas.org/sitemap.xml`](https://history.lankaatlas.org/sitemap.xml)
+- **Ecosystem Discovery:** [`https://lankaatlas.org/llms.txt`](https://lankaatlas.org/llms.txt) · [`https://lankaatlas.org/llms-full.txt`](https://lankaatlas.org/llms-full.txt) · [`https://lankaatlas.org/ecosystem.json`](https://lankaatlas.org/ecosystem.json)
+- **Public Read-Only MCP Endpoint:** `https://mcp.lankaatlas.org/api/mcp` ([Health](https://mcp.lankaatlas.org/healthz)) — query via `search_historical_places`, `get_historical_place`, and `resolve_urn` (`dhamma:place/<id>`)
 
 ## Build, Verify & Test Locally (Zero Dependencies, Node 22+)
 
 ```sh
 npm run build   # Regenerate data/manifest.json SHA-256 digests and sync web/*.json
 npm run verify  # Fail-closed SHA-256 manifest + sync check
-npm test        # Validate all 24 sites, 7 route stops, PWA assets, and honest uncertainty gates
+npm test        # Validate all sites, route stops, PWA assets, and honest uncertainty gates
 node --check web/atlas.js
 ```
