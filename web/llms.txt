@@ -1,0 +1,19 @@
+# Buddhist Historical Atlas (history.lankaatlas.org)
+
+> Evidence-tiered historical and geographic atlas of 30 classical South and Southeast Asian Theravāda Buddhist sites across Majjhimadesa, Gandhāra, Ancient Sri Lanka, and Southeast Asia, with a 9-stop Buddhist Councils and Tipiṭaka transmission overlay.
+
+- **Canonical URL:** https://history.lankaatlas.org/
+- **Repository:** https://github.com/DhammaAtlas/buddhist-historical-atlas
+- **Parent Ecosystem:** https://lankaatlas.org/ (Full AI Guide: https://lankaatlas.org/llms-full.txt)
+- **Open JSON Datasets:**
+  - Places Gazetteer: https://history.lankaatlas.org/places.json
+  - Councils & Transmission Routes: https://history.lankaatlas.org/routes.json
+- **Public MCP Endpoint:** https://mcp.lankaatlas.org/api/mcp
+- **License:** MIT
+
+## Regional Views
+
+- Majjhimadesa (15 sites): https://history.lankaatlas.org/?region=majjhimadesa
+- Ancient Sri Lanka (8 sites): https://history.lankaatlas.org/?region=sri_lanka
+- Southeast Asia (6 sites): https://history.lankaatlas.org/?region=southeast_asia
+- Buddhist Councils Overlay: https://history.lankaatlas.org/?layer=councils
